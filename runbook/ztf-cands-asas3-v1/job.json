@@ -1,0 +1,17 @@
+{
+ "name": "ztf-cands-asas3-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261128T191822Z-astrophysics/asas3job",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_asas3_grade",
+  "python asas3_grade.py --data-dir /data/asas3 --hand-dir /tmp/hand --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "asas3-lc",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 30
+}
