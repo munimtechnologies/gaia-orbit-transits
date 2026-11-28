@@ -1,0 +1,16 @@
+{
+ "name": "ztf-cands-neowise-v1",
+ "kind": "compete",
+ "workdir": "<repo root at the commit that added neowise_grade.py>",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_neowise_grade",
+  "python neowise_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 90,
+ "note": "Code re-grade of findings/2026-11-28-ztf-cands-neowise-graded.md by the frozen rule in findings/2026-11-28-ztf-cands-neowise-prereg.md; out/neowise_grade.json reports agrees_with_hand per star."
+}
