@@ -1,0 +1,17 @@
+{
+ "name": "sb1-flags-retest-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261129T032104Z-astrophysics/compete/sb1-flags-retest-v1/work",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_sb1_flags_grade",
+  "python sb1_flags_grade.py --out-dir /out --data-dir /data --nperm 500"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "sb1-flags-retest",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 150
+}
