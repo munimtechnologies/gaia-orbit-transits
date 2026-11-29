@@ -1,0 +1,17 @@
+{
+ "name": "tyc3614-neowise-v1",
+ "kind": "compete",
+ "workdir": "<run folder>/repo",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_tyc3614_neowise_grade",
+  "python tyc3614_neowise_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "neowise-tyc3614",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 60
+}
