@@ -1,0 +1,17 @@
+{
+ "name": "tyc3384-wasp-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261129T213123Z-astrophysics/repo",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_tyc3384_wasp_grade",
+  "python tyc3384_wasp_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "superwasp-tyc3384",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 60
+}
