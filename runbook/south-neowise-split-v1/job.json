@@ -1,0 +1,16 @@
+{
+ "name": "south-neowise-split-v1",
+ "kind": "compete",
+ "workdir": "<repo root>",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_south_split_grade",
+  "python south_split_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_key": "neowise-south-split",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 90
+}

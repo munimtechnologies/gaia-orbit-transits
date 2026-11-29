@@ -1,0 +1,33 @@
+star,stage,mjd,w1,phase_frozen_or_gaia,in_window,note
+A,train,56705.81359257,10.608,0.2897,fit,phase on Gaia DR3 ephemeris
+A,train,57967.90414237,10.595,0.3183,fit,phase on Gaia DR3 ephemeris
+B,train,56705.61520003,11.267,-0.0014,fit,Gaia primary
+B,train,57245.52555516,11.290,0.5576,fit,Gaia secondary 0.5623
+B,train,57605.15274921,11.268,0.5543,fit,Gaia secondary
+B,train,57799.15395101,11.278,-0.0144,fit,Gaia primary
+B,train,57964.82791660,11.270,0.5576,fit,Gaia secondary
+B,train,57967.83945478,11.260,-0.0321,fit,Gaia primary
+B,train,58166.10637771,11.285,-0.0197,fit,Gaia primary
+C,train,56885.82736014,11.149,0.0296,fit,Gaia ephemeris
+C,train,57069.61090422,11.042,0.0504,fit,Gaia ephemeris
+C,train,57604.03854315,11.099,-0.0199,fit,Gaia ephemeris
+C,train,57964.23808816,11.096,0.6579,fit,Gaia ephemeris
+C,train,57967.05327159,11.052,0.1791,fit,Gaia ephemeris
+C,train,57967.57701167,11.068,0.2760,fit,Gaia ephemeris; twin frame (dropped by cuts) reads 10.945
+C,train,58165.25600841,11.175,-0.1309,fit,Gaia ephemeris; deepest
+A,test,58692.65061472,10.598,0.0475,no,frozen Amendment-2 ephemeris
+A,test,60518.84769003,10.620,0.5041,no,frozen
+B,test,58692.91305772,11.367,-0.2291,no,frozen
+B,test,59423.99004439,11.380,0.3750,no,frozen; cc_flags h000
+B,test,59626.59868569,11.281,-0.0210,yes,frozen primary
+B,test,59787.89625185,11.268,-0.0453,no,frozen; 0.005 outside
+B,test,60519.80425179,11.278,0.6721,no,frozen
+C,test,58691.73505674,11.035,0.3888,no,frozen
+C,test,58893.18898161,11.080,0.6920,yes,frozen secondary 0.6628
+C,test,58893.71221362,11.038,-0.2111,no,frozen
+C,test,58896.65601525,11.051,0.3340,no,frozen
+C,test,59260.89024861,11.098,-0.2207,no,frozen
+C,test,59787.83054557,11.125,0.3529,no,frozen
+C,test,60356.48949341,11.160,0.6515,yes,frozen secondary
+C,test,60518.27454297,11.190,0.6092,no,frozen; 0.014 outside
+C,test,60518.91174096,11.040,0.7272,no,frozen
