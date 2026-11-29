@@ -1,0 +1,18 @@
+{
+ "name": "south-neowise-split-v2",
+ "kind": "compete",
+ "note": "v1 would have stopped at its unit tests (a phase written as 0.69204 vs the code's -0.30796, the same phase mod 1). v2 compares phases mod 1; the grader is unchanged.",
+ "workdir": "<run folder>/repo",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_south_split_grade test_dr4_oos_grade",
+  "python south_split_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "neowise-south-split",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 90
+}
