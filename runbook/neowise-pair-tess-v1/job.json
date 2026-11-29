@@ -1,0 +1,24 @@
+{
+ "name": "neowise-pair-tess-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261129T044218Z-astrophysics/compete/neowise-pair-tess-v1/work",
+ "image": "python:3.12",
+ "setup": [
+  "pip install --no-cache-dir --prefer-binary -r requirements.txt",
+  "python fetch_deps.py"
+ ],
+ "run": [
+  "python -m unittest -v test_pair_grade",
+  "python -m unittest -v test_vpt_followup",
+  "python vpt_followup.py --self-test",
+  "python vpt_followup.py --targets fu_targets.csv --out-dir /out --tmp-dir /tmp/vfu --max-sectors 99",
+  "python pair_grade.py --fu /out/fu_targets_out.csv --summary /out/fu_summary.json --out-dir /out",
+  "python asassn_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "gaia-orbit-tess",
+ "cpu": 1,
+ "memory_gb": 2,
+ "timeout_minutes": 240
+}
