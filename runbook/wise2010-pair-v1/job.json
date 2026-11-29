@@ -1,0 +1,17 @@
+{
+ "name": "wise2010-pair-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261129T060609Z-astrophysics/compete/wise2010-pair-v1/work",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_wise2010_grade",
+  "python wise2010_grade.py --csv wise2010_exposures.csv --out-dir /out --refetch"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "wise2010-pair",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 60
+}
