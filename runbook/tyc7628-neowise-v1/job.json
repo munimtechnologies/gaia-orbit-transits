@@ -1,0 +1,17 @@
+{
+ "name": "tyc7628-neowise-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261129T000930Z-astrophysics/compete/tyc7628-neowise-v1/work",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_tyc7628_grade",
+  "python tyc7628_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "neowise-tyc7628",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 90
+}
