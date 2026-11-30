@@ -1,0 +1,17 @@
+{
+ "name": "hd125386a-neowise-v1",
+ "kind": "compete",
+ "workdir": "<run folder>/repo",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_hd125386a_neowise_grade",
+  "python hd125386a_neowise_grade.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "neowise-hd125386a",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 60
+}
