@@ -1,0 +1,18 @@
+{
+ "name": "dr3-fdr-shifts-v1",
+ "kind": "compete",
+ "workdir": "<run folder>/repo",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_dr4_fdr_shifts",
+  "python fetch_fdr_inputs.py --dest . --out-dir /out",
+  "python dr4_fdr_shifts.py --stars g8_dr3_sb1_stars.csv.gz --epochs g8_dr3_sb1_epochs.csv.gz --tp-ref 2191.5 --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "gaia-orbit-fdr",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 120
+}
