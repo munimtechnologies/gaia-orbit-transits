@@ -1,0 +1,24 @@
+{
+ "name": "dr3-fdr-shifts-v2",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261130T054143Z-astrophysics/fdrjob",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python fetch_pinned.py --ref af65d7b100f91b82caaa4458708b4759e94a064b --dest repo --files sb2_ecl_dr4.py",
+  "python fetch_pinned.py --ref af65d7b100f91b82caaa4458708b4759e94a064b --dest . --files sb2_ecl_dr4.py",
+  "python fetch_pinned.py --ref f0e1fb626cf3f3eb7e514eaa1d696de0733a00b1 --dest repo --files g8_dr3_blind.py",
+  "python fetch_pinned.py --ref 2ee6748ece3929920e154f399cacaa4e13948b00 --dest . --files g8_dr3_sb1.py",
+  "python fetch_pinned.py --ref 46bb58113965526012bbf1abce25454bd9db6396 --dest . --files dr4_fdr_shifts.py test_dr4_fdr_shifts.py",
+  "python -m unittest -v test_g8_dr3_sb1 test_dr4_fdr_shifts",
+  "python g8_dr3_sb1.py --out-dir /out/g8",
+  "python dr4_fdr_shifts.py --stars /out/g8/g8_dr3_sb1_stars.csv.gz --epochs /out/g8/g8_dr3_sb1_epochs.csv.gz --tp-ref 2191.5 --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "gaia-orbit-fdr",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 180,
+ "note": "workdir holds fetch_pinned.py and test_g8_dr3_sb1.py (both in this runbook folder); everything else is fetched at pinned commits"
+}
