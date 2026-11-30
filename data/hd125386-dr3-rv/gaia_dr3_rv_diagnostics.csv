@@ -1,0 +1,3 @@
+source_id,phot_g_mean_mag,bp_rp,radial_velocity,radial_velocity_error,rv_nb_transits,rv_nb_deblended_transits,rv_visibility_periods_used,rv_chisq_pvalue,rv_renormalised_gof,rv_amplitude_robust,rv_template_teff,rv_method_used,rv_expected_sig_to_noise,ruwe,ipd_frac_multi_peak,ipd_gof_harmonic_amplitude,non_single_star,phot_variable_flag,parallax,parallax_error
+5854558019550047872,9.489225,0.28860188,-1.1381677,10.199905,15,9,9,0.0,47.573673,94.7773,8000.0,1,100.83718,0.8416003,0,0.009640073,2,VARIABLE,3.6096744926742637,0.015288021
+5854558023859109760,10.225908,0.5104704,-9.781597,1.6939617,11,9,7,0.7678291,-0.7494987,14.969592,7500.0,1,63.597713,0.8988498,1,0.005820055,0,NOT_AVAILABLE,3.6026433790116954,0.015086348
