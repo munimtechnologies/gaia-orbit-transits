@@ -1,0 +1,14 @@
+{
+ "name": "eba-scan-k3-v1",
+ "kind": "compete",
+ "workdir": "<folder holding eba_scan_k3.py and test_eba_scan_k3.py>",
+ "image": "python:3.12",
+ "setup": [],
+ "run": ["python -m unittest -v test_eba_scan_k3", "python eba_scan_k3.py --data-dir /data --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "eba-scan-k3",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 60
+}
