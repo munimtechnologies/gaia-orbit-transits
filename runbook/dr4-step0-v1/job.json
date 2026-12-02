@@ -1,0 +1,19 @@
+{
+ "name": "dr4-step0-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261202T082822Z-astrophysics/compete/dr4-step0-v1/work",
+ "image": "python:3.12",
+ "setup": ["python fetch_graders.py"],
+ "run": [
+  "python -m unittest -v test_dr4_step0 test_dr4_k3_followup test_dr4_oos_grade",
+  "python dr4_step0.py --out-dir /out --wait-minutes 120",
+  "python dr4_oos_grade.py --in-dir /out/in_oos --out-dir /out",
+  "python dr4_k3_followup.py --in-dir /out/in_k3 --orbits /out/k3_orbits.csv --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "gaia-orbit-tess",
+ "cpu": 1,
+ "memory_gb": 0.5,
+ "timeout_minutes": 300
+}
