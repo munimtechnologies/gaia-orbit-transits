@@ -1,0 +1,29 @@
+{
+ "what": "Gaia DR4 gaiadr4.nss_masses row for TOI-2836 (Gaia DR4 5595993948897473280), read 2 Dec 2026 on ARI Heidelberg TAP (SELECT * FROM gaiadr4.nss_masses WHERE source_id=5595993948897473280), and the companion mass recomputed with Gaia's own host mass",
+ "made_by": "MV2, Munim, Inc.; AI agents working in his name; not checked by a human expert. CC BY 4.0",
+ "nss_masses_row": {
+  "source_id": 5595993948897473280,
+  "solution_id": 4329405996008407073,
+  "combination_method": "SB1_M1",
+  "m1": 1.2078673,
+  "m1_lower": 1.179426,
+  "m1_upper": 1.234587,
+  "m1_ref": "FLAME_GSPPHOT",
+  "m2": null,
+  "m2_lower": 0.06474394,
+  "m2_upper": null,
+  "fluxratio": null,
+  "exoplanet_candidate_hrd_proba": null,
+  "lowmass_candidate_hrd_proba": null,
+  "flag": ""
+ },
+ "m2_lower_mjup": 67.82,
+ "reading": "For SB1_M1 the Gaia DR4 data model defines m2_lower as the 16% confidence level of the secondary mass computed with sin i = 1; m2 and m2_upper are left empty because velocities alone do not fix the inclination. The TESS transit fixes sin i close to 1, which turns the bound into a mass. Consistency: 73.8 MJup x (8.61 - 0.70) / 8.61 = 67.8 MJup, equal to m2_lower.",
+ "recomputed_with_gaia_host": {
+  "host_mass_msun": 1.2078673,
+  "m2_mjup_fixed_ephemeris_K_8.42": 72.1,
+  "m2_mjup_gaia_pipeline_K_8.61": 73.8,
+  "method": "companion_mass_mjup() of toi2836_rvfit.py (sin i = 1, e = 0, P = 3.2379325 d), hand-iterated; K values from data/dr4-transit-orbits/toi2836_rvfit.json and the Gaia SB1 orbit"
+ },
+ "msun_to_mjup": 1047.57
+}
