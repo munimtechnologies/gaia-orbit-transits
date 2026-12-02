@@ -1,0 +1,14 @@
+{
+ "name": "dr4-eclipsing-bd-v1",
+ "kind": "compete",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_dr4_eclipsing_bd",
+  "python dr4_eclipsing_bd.py --out-dir /out"
+ ],
+ "network": true,
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 480
+}
