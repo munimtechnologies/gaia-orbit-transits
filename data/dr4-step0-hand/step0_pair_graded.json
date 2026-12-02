@@ -1,0 +1,58 @@
+{
+ "what": "Gaia DR4 release-day grade of tests D1-D3 (findings/2026-11-29-neowise-pair-dr4-prereg.md) for TYC 3384-347-1 and TYC 1316-1554-1",
+ "graded_utc": "2026-12-02T12:45Z",
+ "how": "Inputs read by hand on release day (ARI Heidelberg Gaia TAP for gaiadr4.nss_two_body_orbit and gaiadr4.vari_eclipsing_binary; ESA DataLink for G epoch photometry); inputs are in dr4_step0_hand.py. Values below were computed by hand and are reproduced by the frozen grader dr4_step0.grade_pair_star 0.1.0 in test_dr4_step0_hand.py (publish test_first). The queued job dr4-step0-v1 re-downloads everything directly; if it differs, its grade replaces this one with a dated changelog line.",
+ "pair": [
+  {
+   "name": "TYC 3384-347-1",
+   "gaia_dr3_and_dr4_source_id": "968093290740779008",
+   "P_neowise_frozen_d": 4.000757,
+   "P_dr3_d": 4.00116087,
+   "P_dr3_err_d": 0.000204,
+   "D1": {"verdict": "NEOWISE_FAVOURED", "solution_type": "SB1", "P4_d": 4.00073317291767, "s4_d": 6.501241e-05,
+          "sigmas_from_neowise": 0.37, "sigmas_from_dr3": 6.58, "prediction": "NEITHER not counted against (periods only 2 DR3 sigma apart)"},
+   "D2": {"verdict": "PASS", "vari_eclipsing_binary_frequency_per_d": 0.24995312542241957, "period_d": 4.00075013,
+          "ppm_from_neowise": -1.72, "model_type": "TWOGAUSSIANS", "frequency_rv_consistency_flag": 1, "prediction": "PASS"},
+   "D3": {"verdict": "INCONCLUSIVE", "n_epochs_after_dr3": 35, "m0_G": 11.485415, "threshold_mag": 0.04, "n_faint": 3,
+          "k_in_window": 3, "k_primary": 2, "k_secondary": 1, "window_fraction": 0.14, "p_binom": 0.002744,
+          "p_bar": 0.001, "faint_epochs_btjd_phase_dmag": [[1053.4726, -0.0182, 0.051], [1433.6892, 0.0180, 0.124], [1535.6200, 0.4959, 0.157]]},
+   "overall": "NOT_CONFIRMED_BY_D3",
+   "reported_only": {
+     "all_66_dr4_epochs_neowise_ephemeris": {"n_faint": 8, "k_in_window": 8, "p_binom": 1.4758e-07, "verdict": "CONFIRMED", "note": "includes the DR3-era epochs that raised the original flag; not independent"},
+     "after_dr3_epochs_dr3_ephemeris": {"n_faint": 3, "k_in_window": 2, "p_binom": 0.053312, "verdict": "INCONCLUSIVE"},
+     "dr4_eclipse_model_primary_phase_on_neowise_ephemeris": 0.0029,
+     "dr4_eclipse_model_primary_phase_on_dr3_ephemeris": -0.0184,
+     "dr4_eclipse_model_secondary_phase_on_neowise_ephemeris": 0.4995,
+     "neowise_secondary_phase_frozen": 0.5007
+   }
+  },
+  {
+   "name": "TYC 1316-1554-1",
+   "gaia_dr3_and_dr4_source_id": "3350075697770930304",
+   "P_neowise_frozen_d": 1.6261734,
+   "P_dr3_d": 1.62628433,
+   "P_dr3_err_d": 1.41e-05,
+   "D1": {"verdict": "NEOWISE_FAVOURED", "solution_type": "SB1", "P4_d": 1.6261918947114054, "s4_d": 1.551713e-05,
+          "sigmas_from_neowise": 1.19, "sigmas_from_dr3": 5.96, "dr4_minus_dr3_in_dr3_sigma": -6.56, "prediction": "NEOWISE_FAVOURED (met)"},
+   "D2": {"verdict": "PASS", "vari_eclipsing_binary_frequency_per_d": 0.6149412974444503, "period_d": 1.62617148,
+          "ppm_from_neowise": -1.18, "model_type": "TWOGAUSSIANS_WITH_ELLIPSOIDAL_ON_ECLIPSE1", "frequency_rv_consistency_flag": 1, "prediction": "PASS"},
+   "D3": {"verdict": "INCONCLUSIVE", "n_epochs_after_dr3": 23, "m0_G": 10.577386, "threshold_mag": 0.04, "n_faint": 0,
+          "k_in_window": 0, "window_fraction": 0.24, "p_binom": 1.0, "p_bar": 0.001,
+          "note": "no post-DR3 epoch is 0.04 mag fainter than the median; deepest are 0.033 mag at NEOWISE phase 0.514 (secondary window) and 0.021 mag at 0.031 (primary window)"},
+   "overall": "NOT_CONFIRMED_BY_D3",
+   "reported_only": {
+     "dr4_eclipse_model_primary_phase_on_neowise_ephemeris": -0.0085,
+     "dr4_eclipse_model_primary_phase_on_dr3_ephemeris": -0.0434,
+     "dr4_eclipse_model_secondary_phase_on_neowise_ephemeris": 0.4997,
+     "neowise_secondary_phase_frozen": 0.488
+   }
+  }
+ ],
+ "chart_period_offsets_in_dr4_sigma": [
+  {"label": "TYC 3384-347-1: NEOWISE period", "value": 0.37},
+  {"label": "TYC 3384-347-1: Gaia DR3 period", "value": 6.58},
+  {"label": "TYC 1316-1554-1: NEOWISE period", "value": 1.19},
+  {"label": "TYC 1316-1554-1: Gaia DR3 period", "value": 5.96}
+ ],
+ "assumptions": "DR4 source ids equal the DR3 ids (DR4 positions match; the D1 text looks the ids up directly). reference_time of vari_eclipsing_binary taken as Gaia time (BJD TCB - 2455197.5), as in DR3; the eclipse-model phases are reported only. Gaia time to BTJD: minus 1802.5 d."
+}
