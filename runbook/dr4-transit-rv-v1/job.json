@@ -1,0 +1,17 @@
+{
+ "name": "dr4-transit-rv-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261202T211544Z-astrophysics/job-trv",
+ "image": "python:3.12",
+ "setup": [],
+ "run": [
+  "python -m unittest -v test_dr4_transit_rv",
+  "python dr4_transit_rv.py --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "dr4-transit-rv",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 480
+}
