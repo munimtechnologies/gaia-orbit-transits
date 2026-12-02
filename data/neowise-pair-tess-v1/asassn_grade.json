@@ -1,0 +1,778 @@
+{
+ "version": "0.1.0",
+ "common_version": "0.1.0",
+ "stars": [
+  {
+   "name": "TYC 3384-347-1",
+   "asas_sn_id": "77310826752",
+   "sep_arcsec": 0.002430311744720639,
+   "n_raw": 859,
+   "bands": {
+    "V": {
+     "n_points": 256,
+     "m0": 0.0,
+     "s": 0.009246161281591612,
+     "threshold": 0.04,
+     "w": 0.14,
+     "n_faint": 0,
+     "k_in_window": 0,
+     "k_primary": 0,
+     "k_secondary": 0,
+     "nights_in_window": 0,
+     "p_binom": 1.0,
+     "empirical_fraction": 0.0,
+     "p_empirical": 1.0,
+     "n_core_primary": 0,
+     "core_primary_minus_m0": null,
+     "n_core_secondary": 0,
+     "core_secondary_minus_m0": null,
+     "fail_ratio": false,
+     "fail_core_absent": false,
+     "verdict": "INCONCLUSIVE",
+     "faint": [],
+     "dropped_cameras": {}
+    },
+    "g": {
+     "n_points": 486,
+     "m0": 0.0,
+     "s": 0.013693317644568239,
+     "threshold": 0.041079952933704714,
+     "w": 0.14,
+     "n_faint": 61,
+     "k_in_window": 60,
+     "k_primary": 31,
+     "k_secondary": 29,
+     "nights_in_window": 57,
+     "p_binom": 3.0808310655803457e-50,
+     "empirical_fraction": 0.20164609053497942,
+     "p_empirical": 9.219517846636345e-41,
+     "n_core_primary": 22,
+     "core_primary_minus_m0": 0.22990467278647042,
+     "n_core_secondary": 20,
+     "core_secondary_minus_m0": 0.12030975428935786,
+     "fail_ratio": false,
+     "fail_core_absent": false,
+     "verdict": "CONFIRMED",
+     "faint": [
+      {
+       "t_btjd": 1213.59169,
+       "dmag": 0.2413,
+       "phase": 0.00401,
+       "in": true
+      },
+      {
+       "t_btjd": 1231.65317,
+       "dmag": 0.0766,
+       "phase": -0.48147,
+       "in": true
+      },
+      {
+       "t_btjd": 1237.6459,
+       "dmag": 0.1581,
+       "phase": 0.01643,
+       "in": true
+      },
+      {
+       "t_btjd": 1245.6174,
+       "dmag": 0.2524,
+       "phase": 0.00892,
+       "in": true
+      },
+      {
+       "t_btjd": 1509.66873,
+       "dmag": 0.2032,
+       "phase": 0.00927,
+       "in": true
+      },
+      {
+       "t_btjd": 1581.63597,
+       "dmag": 0.2304,
+       "phase": -0.00233,
+       "in": true
+      },
+      {
+       "t_btjd": 1583.63254,
+       "dmag": 0.1493,
+       "phase": 0.49672,
+       "in": true
+      },
+      {
+       "t_btjd": 1585.62278,
+       "dmag": 0.1852,
+       "phase": -0.00582,
+       "in": true
+      },
+      {
+       "t_btjd": 1591.73329,
+       "dmag": 0.0496,
+       "phase": -0.47848,
+       "in": true
+      },
+      {
+       "t_btjd": 1605.63213,
+       "dmag": 0.246,
+       "phase": -0.00442,
+       "in": true
+      },
+      {
+       "t_btjd": 1607.63441,
+       "dmag": 0.1418,
+       "phase": 0.49605,
+       "in": true
+      },
+      {
+       "t_btjd": 1611.60563,
+       "dmag": 0.0819,
+       "phase": 0.48867,
+       "in": true
+      },
+      {
+       "t_btjd": 1861.69697,
+       "dmag": 0.2707,
+       "phase": -0.00033,
+       "in": true
+      },
+      {
+       "t_btjd": 1861.69944,
+       "dmag": 0.2687,
+       "phase": 0.00029,
+       "in": true
+      },
+      {
+       "t_btjd": 1911.73282,
+       "dmag": 0.1282,
+       "phase": -0.49373,
+       "in": true
+      },
+      {
+       "t_btjd": 1931.80204,
+       "dmag": 0.0432,
+       "phase": -0.47737,
+       "in": true
+      },
+      {
+       "t_btjd": 1933.6763,
+       "dmag": 0.1977,
+       "phase": -0.0089,
+       "in": true
+      },
+      {
+       "t_btjd": 1961.65465,
+       "dmag": 0.0826,
+       "phase": -0.01563,
+       "in": true
+      },
+      {
+       "t_btjd": 2261.72757,
+       "dmag": 0.1484,
+       "phase": -0.0116,
+       "in": true
+      },
+      {
+       "t_btjd": 2281.75942,
+       "dmag": 0.2373,
+       "phase": -0.00458,
+       "in": true
+      },
+      {
+       "t_btjd": 2287.75444,
+       "dmag": 0.094,
+       "phase": 0.49389,
+       "in": true
+      },
+      {
+       "t_btjd": 2527.8934,
+       "dmag": 0.054,
+       "phase": -0.48273,
+       "in": true
+      },
+      {
+       "t_btjd": 2585.78361,
+       "dmag": 0.1814,
+       "phase": -0.01292,
+       "in": true
+      },
+      {
+       "t_btjd": 2587.9117,
+       "dmag": 0.0502,
+       "phase": -0.481,
+       "in": true
+      },
+      {
+       "t_btjd": 2591.85184,
+       "dmag": 0.1489,
+       "phase": -0.49615,
+       "in": true
+      },
+      {
+       "t_btjd": 2625.80764,
+       "dmag": 0.2017,
+       "phase": -0.0088,
+       "in": true
+      },
+      {
+       "t_btjd": 2631.88154,
+       "dmag": 0.1105,
+       "phase": -0.49062,
+       "in": true
+      },
+      {
+       "t_btjd": 2637.80578,
+       "dmag": 0.1895,
+       "phase": -0.00984,
+       "in": true
+      },
+      {
+       "t_btjd": 2639.85916,
+       "dmag": 0.143,
+       "phase": -0.49659,
+       "in": true
+      },
+      {
+       "t_btjd": 2643.78492,
+       "dmag": 0.076,
+       "phase": 0.48467,
+       "in": true
+      },
+      {
+       "t_btjd": 2645.78227,
+       "dmag": 0.0717,
+       "phase": -0.01609,
+       "in": true
+      },
+      {
+       "t_btjd": 2645.78475,
+       "dmag": 0.0521,
+       "phase": -0.01547,
+       "in": true
+      },
+      {
+       "t_btjd": 2651.80812,
+       "dmag": 0.123,
+       "phase": 0.49009,
+       "in": true
+      },
+      {
+       "t_btjd": 2659.8027,
+       "dmag": 0.0783,
+       "phase": 0.48835,
+       "in": true
+      },
+      {
+       "t_btjd": 2839.90609,
+       "dmag": 0.1103,
+       "phase": -0.49432,
+       "in": true
+      },
+      {
+       "t_btjd": 2845.88667,
+       "dmag": 0.29,
+       "phase": 0.00054,
+       "in": true
+      },
+      {
+       "t_btjd": 2847.88581,
+       "dmag": 0.1447,
+       "phase": -0.49977,
+       "in": true
+      },
+      {
+       "t_btjd": 2849.87725,
+       "dmag": 0.2844,
+       "phase": -0.002,
+       "in": true
+      },
+      {
+       "t_btjd": 2853.86824,
+       "dmag": 0.212,
+       "phase": -0.00444,
+       "in": true
+      },
+      {
+       "t_btjd": 2855.86283,
+       "dmag": 0.1006,
+       "phase": 0.49411,
+       "in": true
+      },
+      {
+       "t_btjd": 2869.97112,
+       "dmag": 0.0646,
+       "phase": 0.02052,
+       "in": true
+      },
+      {
+       "t_btjd": 2869.97238,
+       "dmag": 0.0622,
+       "phase": 0.02083,
+       "in": true
+      },
+      {
+       "t_btjd": 2871.9432,
+       "dmag": 0.0845,
+       "phase": -0.48656,
+       "in": true
+      },
+      {
+       "t_btjd": 2885.96356,
+       "dmag": 0.0901,
+       "phase": 0.01787,
+       "in": true
+      },
+      {
+       "t_btjd": 2911.82834,
+       "dmag": 0.0876,
+       "phase": 0.48284,
+       "in": true
+      },
+      {
+       "t_btjd": 2963.86187,
+       "dmag": 0.1195,
+       "phase": 0.48876,
+       "in": true
+      },
+      {
+       "t_btjd": 2965.74734,
+       "dmag": 0.0933,
+       "phase": -0.03996,
+       "in": false
+      },
+      {
+       "t_btjd": 3214.02672,
+       "dmag": 0.089,
+       "phase": 0.01814,
+       "in": true
+      },
+      {
+       "t_btjd": 3221.99483,
+       "dmag": 0.2294,
+       "phase": 0.00979,
+       "in": true
+      },
+      {
+       "t_btjd": 3231.9,
+       "dmag": 0.0551,
+       "phase": 0.48562,
+       "in": true
+      },
+      {
+       "t_btjd": 3239.93844,
+       "dmag": 0.1211,
+       "phase": 0.49484,
+       "in": true
+      },
+      {
+       "t_btjd": 3242.00716,
+       "dmag": 0.1888,
+       "phase": 0.01193,
+       "in": true
+      },
+      {
+       "t_btjd": 3257.88987,
+       "dmag": 0.0723,
+       "phase": -0.01815,
+       "in": true
+      },
+      {
+       "t_btjd": 3263.91708,
+       "dmag": 0.1034,
+       "phase": 0.48837,
+       "in": true
+      },
+      {
+       "t_btjd": 3271.97387,
+       "dmag": 0.1506,
+       "phase": -0.49781,
+       "in": true
+      },
+      {
+       "t_btjd": 3283.90197,
+       "dmag": 0.0567,
+       "phase": 0.48365,
+       "in": true
+      },
+      {
+       "t_btjd": 3303.98568,
+       "dmag": 0.1272,
+       "phase": -0.49637,
+       "in": true
+      },
+      {
+       "t_btjd": 3317.98422,
+       "dmag": 0.2371,
+       "phase": 0.0026,
+       "in": true
+      },
+      {
+       "t_btjd": 3337.92777,
+       "dmag": 0.1219,
+       "phase": -0.01246,
+       "in": true
+      },
+      {
+       "t_btjd": 3564.05938,
+       "dmag": 0.1016,
+       "phase": -0.49025,
+       "in": true
+      },
+      {
+       "t_btjd": 3630.01687,
+       "dmag": 0.2381,
+       "phase": -0.004,
+       "in": true
+      }
+     ],
+     "dropped_cameras": {}
+    }
+   },
+   "verdict": "CONFIRMED"
+  },
+  {
+   "name": "TYC 1316-1554-1",
+   "asas_sn_id": "472447151341",
+   "sep_arcsec": 0.015660004068185077,
+   "n_raw": 1393,
+   "bands": {
+    "V": {
+     "n_points": 182,
+     "m0": 0.0,
+     "s": 0.05979114805976575,
+     "threshold": 0.17937344417929724,
+     "w": 0.24,
+     "n_faint": 8,
+     "k_in_window": 4,
+     "k_primary": 2,
+     "k_secondary": 2,
+     "nights_in_window": 4,
+     "p_binom": 0.10043616500121598,
+     "empirical_fraction": 0.25824175824175827,
+     "p_empirical": 0.12553612317186938,
+     "n_core_primary": 6,
+     "core_primary_minus_m0": 0.05406494895048919,
+     "n_core_secondary": 7,
+     "core_secondary_minus_m0": 0.06150531051840247,
+     "fail_ratio": false,
+     "fail_core_absent": false,
+     "verdict": "INCONCLUSIVE",
+     "faint": [
+      {
+       "t_btjd": 285.09063,
+       "dmag": 0.2227,
+       "phase": -0.26537,
+       "in": false
+      },
+      {
+       "t_btjd": 304.14995,
+       "dmag": 0.182,
+       "phase": 0.45497,
+       "in": true
+      },
+      {
+       "t_btjd": 314.93594,
+       "dmag": 0.3206,
+       "phase": 0.08772,
+       "in": false
+      },
+      {
+       "t_btjd": 317.92881,
+       "dmag": 0.3239,
+       "phase": -0.07185,
+       "in": false
+      },
+      {
+       "t_btjd": 344.85689,
+       "dmag": 0.3323,
+       "phase": 0.48732,
+       "in": true
+      },
+      {
+       "t_btjd": 423.89623,
+       "dmag": 0.2919,
+       "phase": 0.09182,
+       "in": false
+      },
+      {
+       "t_btjd": 970.12923,
+       "dmag": 0.2038,
+       "phase": -0.00735,
+       "in": true
+      },
+      {
+       "t_btjd": 1344.12495,
+       "dmag": 0.1931,
+       "phase": -0.0222,
+       "in": true
+      }
+     ],
+     "dropped_cameras": {}
+    },
+    "g": {
+     "n_points": 1044,
+     "m0": 8.881784197001252e-16,
+     "s": 0.06815741390811637,
+     "threshold": 0.20447224172434914,
+     "w": 0.24,
+     "n_faint": 40,
+     "k_in_window": 15,
+     "k_primary": 11,
+     "k_secondary": 4,
+     "nights_in_window": 15,
+     "p_binom": 0.039366575640025554,
+     "empirical_fraction": 0.2624521072796935,
+     "p_empirical": 0.07859731185213055,
+     "n_core_primary": 49,
+     "core_primary_minus_m0": 0.06956600857868889,
+     "n_core_secondary": 42,
+     "core_secondary_minus_m0": 0.029234698629473144,
+     "fail_ratio": true,
+     "fail_core_absent": false,
+     "verdict": "FAIL",
+     "faint": [
+      {
+       "t_btjd": 1901.6828,
+       "dmag": 0.2527,
+       "phase": -0.15726,
+       "in": false
+      },
+      {
+       "t_btjd": 1905.68614,
+       "dmag": 0.3479,
+       "phase": 0.30455,
+       "in": false
+      },
+      {
+       "t_btjd": 2221.75397,
+       "dmag": 0.2287,
+       "phase": -0.33252,
+       "in": false
+      },
+      {
+       "t_btjd": 2277.61381,
+       "dmag": 0.2058,
+       "phase": 0.01797,
+       "in": true
+      },
+      {
+       "t_btjd": 2286.57028,
+       "dmag": 0.2715,
+       "phase": -0.47433,
+       "in": true
+      },
+      {
+       "t_btjd": 2318.2738,
+       "dmag": 0.2728,
+       "phase": 0.02144,
+       "in": true
+      },
+      {
+       "t_btjd": 2326.51354,
+       "dmag": 0.2431,
+       "phase": 0.0884,
+       "in": false
+      },
+      {
+       "t_btjd": 2471.84933,
+       "dmag": 0.2106,
+       "phase": 0.46127,
+       "in": true
+      },
+      {
+       "t_btjd": 2547.67645,
+       "dmag": 0.2386,
+       "phase": 0.09044,
+       "in": false
+      },
+      {
+       "t_btjd": 2562.8409,
+       "dmag": 0.2052,
+       "phase": 0.41568,
+       "in": false
+      },
+      {
+       "t_btjd": 2563.5984,
+       "dmag": 0.2614,
+       "phase": -0.11851,
+       "in": false
+      },
+      {
+       "t_btjd": 2570.57437,
+       "dmag": 0.2682,
+       "phase": 0.1713,
+       "in": false
+      },
+      {
+       "t_btjd": 2573.64694,
+       "dmag": 0.3546,
+       "phase": 0.06075,
+       "in": false
+      },
+      {
+       "t_btjd": 2580.59173,
+       "dmag": 0.2539,
+       "phase": 0.33138,
+       "in": false
+      },
+      {
+       "t_btjd": 2581.64135,
+       "dmag": 0.258,
+       "phase": -0.02316,
+       "in": true
+      },
+      {
+       "t_btjd": 2583.54297,
+       "dmag": 0.2415,
+       "phase": 0.14622,
+       "in": false
+      },
+      {
+       "t_btjd": 2598.67423,
+       "dmag": 0.297,
+       "phase": 0.45104,
+       "in": true
+      },
+      {
+       "t_btjd": 2605.46098,
+       "dmag": 0.2185,
+       "phase": -0.37551,
+       "in": false
+      },
+      {
+       "t_btjd": 2607.68316,
+       "dmag": 0.2282,
+       "phase": -0.009,
+       "in": true
+      },
+      {
+       "t_btjd": 2611.5514,
+       "dmag": 0.2201,
+       "phase": 0.36974,
+       "in": false
+      },
+      {
+       "t_btjd": 2612.65863,
+       "dmag": 0.3484,
+       "phase": 0.05062,
+       "in": true
+      },
+      {
+       "t_btjd": 2618.40374,
+       "dmag": 0.2117,
+       "phase": -0.41648,
+       "in": false
+      },
+      {
+       "t_btjd": 2620.69587,
+       "dmag": 0.396,
+       "phase": -0.00695,
+       "in": true
+      },
+      {
+       "t_btjd": 2637.63725,
+       "dmag": 0.2278,
+       "phase": 0.41099,
+       "in": false
+      },
+      {
+       "t_btjd": 2639.5228,
+       "dmag": 0.2519,
+       "phase": -0.42951,
+       "in": false
+      },
+      {
+       "t_btjd": 2648.34771,
+       "dmag": 0.2786,
+       "phase": -0.00271,
+       "in": true
+      },
+      {
+       "t_btjd": 2679.2329,
+       "dmag": 0.207,
+       "phase": -0.01016,
+       "in": true
+      },
+      {
+       "t_btjd": 2815.63638,
+       "dmag": 0.9763,
+       "phase": -0.13012,
+       "in": false
+      },
+      {
+       "t_btjd": 2835.59676,
+       "dmag": 0.2134,
+       "phase": 0.14432,
+       "in": false
+      },
+      {
+       "t_btjd": 2847.97987,
+       "dmag": 0.2537,
+       "phase": -0.2408,
+       "in": false
+      },
+      {
+       "t_btjd": 2870.50747,
+       "dmag": 0.324,
+       "phase": -0.38766,
+       "in": false
+      },
+      {
+       "t_btjd": 2879.49489,
+       "dmag": 0.2439,
+       "phase": 0.13906,
+       "in": false
+      },
+      {
+       "t_btjd": 2884.49181,
+       "dmag": 0.2578,
+       "phase": 0.21187,
+       "in": false
+      },
+      {
+       "t_btjd": 2909.3913,
+       "dmag": 0.2658,
+       "phase": -0.47642,
+       "in": true
+      },
+      {
+       "t_btjd": 2939.42606,
+       "dmag": 0.255,
+       "phase": -0.00683,
+       "in": true
+      },
+      {
+       "t_btjd": 2942.52868,
+       "dmag": 0.2491,
+       "phase": -0.0989,
+       "in": false
+      },
+      {
+       "t_btjd": 3241.89661,
+       "dmag": 0.2188,
+       "phase": -0.00541,
+       "in": true
+      },
+      {
+       "t_btjd": 3254.86932,
+       "dmag": 0.2067,
+       "phase": -0.02797,
+       "in": true
+      },
+      {
+       "t_btjd": 3268.82068,
+       "dmag": 0.3194,
+       "phase": -0.44871,
+       "in": false
+      },
+      {
+       "t_btjd": 3555.05324,
+       "dmag": 0.2233,
+       "phase": -0.4327,
+       "in": false
+      }
+     ],
+     "dropped_cameras": {}
+    }
+   },
+   "verdict": "FAIL"
+  }
+ ],
+ "install": "pyasassn exit 1 Unavailable: Cannot import 'setuptools.build_meta'\n      [end of output]\n  \n  note: This error originates from a subprocess, and is likely not a problem with pip.\nerror: subprocess-exited-with-error\n\n\u00d7 pip subprocess to install build dependencies did not run successfully.\n\u2502 exit code: 2\n\u2570\u2500> See above for output.\n\nnote: This error originates from a subprocess, and is likely not a problem with pip.\n; git+https://github.com/asas-sn/skypatrol.git exit 0   Running command git clone --filter=blob:none --quiet https://github.com/asas-sn/skypatrol.git /tmp/pip-req-build-z4p7s7nv\n"
+}

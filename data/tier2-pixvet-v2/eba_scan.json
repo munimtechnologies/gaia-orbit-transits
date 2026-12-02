@@ -1,0 +1,853 @@
+{
+ "version": "0.1.0",
+ "started": "2026-12-01T19:47:49Z",
+ "obaf_eb": {
+  "n_rows": 61372,
+  "hits": {
+   "306114087": [
+    {
+     "TIC": "306114087",
+     "dmode": "222.455043639586",
+     "dsigma_lower": "6.402088232704955",
+     "dsigma_upper": "7.94269766091486",
+     "Jmag": "7.124000099999999",
+     "Hmag": "7.089000200000001",
+     "Kmag": "7.059",
+     "e_Jmag": "0.027000001",
+     "e_Hmag": "0.052999999",
+     "e_Kmag": "0.027000001",
+     "r_sum_phys": "0.2584674236855491",
+     "period": "1.2932227638717682",
+     "p_err": "0.0005235332712976",
+     "depth_1": "0.0093875914900199",
+     "depth_2": "0.000130343918234",
+     "Tmag": "7.379700200000001",
+     "e_phys": "0.5636939814050076",
+     "result_flag": "1",
+     "Mass_1_median": "2.749456950372001",
+     "Mass_1_lower": "2.5391259520326512",
+     "Mass_1_upper": "2.7496958668141587",
+     "R1_median": "2.2376528460830207",
+     "R1_lower": "2.1115289373586243",
+     "R1_upper": "2.698652387400036",
+     "age1_median": "208980999.6371425",
+     "age1_lower": "119615949.00681034",
+     "age1_upper": "374147135.0926492",
+     "Xc1_median": "0.5267072960831717",
+     "Xc1_lower": "0.3741449494170318",
+     "Xc1_upper": "0.6113486796230014",
+     "Mass_2_median": "1.989782247298069",
+     "Mass_2_lower": "1.559736832422557",
+     "Mass_2_upper": "2.3398185980409574",
+     "R2_median": "1.7217266025714646",
+     "R2_lower": "1.5513187963266155",
+     "R2_upper": "1.859702894133968",
+     "age2_median": "212877905.9310429",
+     "age2_lower": "120149281.29669364",
+     "age2_upper": "374226661.004224",
+     "Xc2_median": "0.649304593973046",
+     "Xc2_lower": "0.5989727986128592",
+     "Xc2_upper": "0.6501278843397365",
+     "a_median": "15.61841194812404",
+     "a_lower": "15.318589262945824",
+     "a_upper": "16.406270594747497",
+     "SpT_by_mass": "A",
+     "SpT_by_Simbad": "A0",
+     "Simbad_mainSpT": "A0",
+     "eclipse_prob_mean_ZAMS": "",
+     "eclipse_prob_lower_ZAMS": "",
+     "eclipse_prob_upper_ZAMS": "",
+     "eclipse_prob_success_ZAMS": "",
+     "eclipse_prob_mean_TAMS": "",
+     "eclipse_prob_lower_TAMS": "",
+     "eclipse_prob_upper_TAMS": "",
+     "eclipse_prob_success_TAMS": "",
+     "eclipse_prob_Simbad_ZAMS": "0.2609165562913907",
+     "eclipse_prob_Simbad_TAMS": ""
+    }
+   ],
+   "323292655": [
+    {
+     "TIC": "323292655",
+     "dmode": "98.66648134545572",
+     "dsigma_lower": "1.0777188120085697",
+     "dsigma_upper": "1.0978195019737882",
+     "Jmag": "5.994",
+     "Hmag": "5.8769999",
+     "Kmag": "5.8520002",
+     "e_Jmag": "0.029999999",
+     "e_Hmag": "0.037999999",
+     "e_Kmag": "0.034000002",
+     "r_sum_phys": "0.6930013948659137",
+     "period": "0.8349677287819856",
+     "p_err": "1.3038653957917498e-05",
+     "depth_1": "0.4936238274500486",
+     "depth_2": "0.0188583294101362",
+     "Tmag": "5.8257999000000025",
+     "e_phys": "0.3355990154162576",
+     "result_flag": "1",
+     "Mass_1_median": "1.5594176864454603",
+     "Mass_1_lower": "1.5593041441047395",
+     "Mass_1_upper": "1.6991147587530653",
+     "R1_median": "2.0203201064822016",
+     "R1_lower": "1.9918667291569",
+     "R1_upper": "2.64941120517862",
+     "age1_median": "1532240167.172753",
+     "age1_lower": "1470997495.2746406",
+     "age1_upper": "1532749609.5543537",
+     "Xc1_median": "0.2990897209931105",
+     "Xc1_lower": "0.1508194564937067",
+     "Xc1_upper": "0.2991293313876186",
+     "Mass_2_median": "1.4395691022353274",
+     "Mass_2_lower": "0.8899688347934042",
+     "Mass_2_upper": "1.4396314444517786",
+     "R2_median": "1.6759266033092282",
+     "R2_lower": "0.7878672511806915",
+     "R2_upper": "1.678357336076841",
+     "age2_median": "1531372953.5366752",
+     "age2_lower": "1471084145.0704389",
+     "age2_upper": "1531850237.5432866",
+     "Xc2_median": "0.399434724547153",
+     "Xc2_lower": "0.3994024638803006",
+     "Xc2_upper": "0.6506806220490579",
+     "a_median": "5.343170944520773",
+     "a_lower": "4.852794667647565",
+     "a_upper": "5.350807814676455",
+     "SpT_by_mass": "F",
+     "SpT_by_Simbad": "A7V",
+     "Simbad_mainSpT": "A7",
+     "eclipse_prob_mean_ZAMS": "",
+     "eclipse_prob_lower_ZAMS": "",
+     "eclipse_prob_upper_ZAMS": "",
+     "eclipse_prob_success_ZAMS": "",
+     "eclipse_prob_mean_TAMS": "",
+     "eclipse_prob_lower_TAMS": "",
+     "eclipse_prob_upper_TAMS": "",
+     "eclipse_prob_success_TAMS": "",
+     "eclipse_prob_Simbad_ZAMS": "0.36759025787965616",
+     "eclipse_prob_Simbad_TAMS": ""
+    }
+   ]
+  }
+ },
+ "eba": {
+  "n_text": 34483,
+  "n_scanned": 34483,
+  "skipped_large": [],
+  "errors": {},
+  "hits": {
+   "157469799": [
+    {
+     "file": "CHECKCARD.csv",
+     "lines": [
+      61
+     ],
+     "snippet": [
+      "A98,157469799,BD+45 2574 A,264.966173,41.314466,8.948,T,3.5063244,0.0000002,3172.71372,24.5,3.85,\"confirmed; on component A of visual pair A 695; period twice the fold period; SPOC TCE 1.7532 d (P/2, MES 4313, suspecte\",2026-10-19T23:38:40Z,2026-10-23T07:32:21,0.1,332,\"lk.search_lightcurve(\"\"TIC 157"
+     ]
+    },
+    {
+     "file": "accepted-systems.csv",
+     "lines": [
+      93
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,264.966173,41.314466,through 2026-11-05,previously accepted under the historical review standard,overview/systems.csv"
+     ]
+    },
+    {
+     "file": "catalogue/systems-table.csv",
+     "lines": [
+      93
+     ],
+     "snippet": [
+      "A98,confirmed,157469799,1345750246115251840,BD+45 2574 A,264.966173,41.314466,8.948,9.325,3.5063244,245,196,3.85,SB2C,3.50631,,83.47,Gaia-orbit period fold,Gaia-orbit period fold at P < 20 d,through 2026-11-05,no K note,Paper Table A1 gives no K note (Kostov et al. 2025 table 2); Gaia DR3 classifier"
+     ]
+    },
+    {
+     "file": "overview/systems.csv",
+     "lines": [
+      93
+     ],
+     "snippet": [
+      "A98,157469799,confirmed,264.966173,41.314466,true,objects.csv"
+     ]
+    },
+    {
+     "file": "paper.html",
+     "lines": [
+      602
+     ],
+     "snippet": [
+      "<tr><td>A98</td><td>157469799</td><td>BD+45 2574 A</td><td>8.948</td><td>Fold</td><td>confirmed</td></tr>"
+     ]
+    },
+    {
+     "file": "reviews/2026-10-30-next70/queue-provenance.json",
+     "lines": [
+      38
+     ],
+     "snippet": [
+      "    \"157469799\","
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R689/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R690/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R691/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R692/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R693/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R694/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R695/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R696/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R697/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R698/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R699/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R700/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R701/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R702/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R703/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R704/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R705/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R706/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R707/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R708/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R709/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R710/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R711/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R712/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R713/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R714/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R715/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R716/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R717/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R718/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R719/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R720/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R721/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R722/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R723/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/R724/batch-shared/selection-time-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-baseline-reconciliation/known-removals/revised-identity-accounting.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,264.966173,41.314466,true,objects.csv,confirmed,confirmed,true,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-catalogue-recovery/catalogues/exact-labels.json",
+     "lines": [
+      187
+     ],
+     "snippet": [
+      "  \"157469799\": \"A98\","
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-catalogue-recovery/catalogues/positions-969.json",
+     "lines": [
+      73155,
+      73157
+     ],
+     "snippet": [
+      "\"157469799\": {",
+      "\"ID\": 157469799,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-next100/accepted-ledger.csv",
+     "lines": [
+      94
+     ],
+     "snippet": [
+      "A98,157469799,,confirmed,True,new_claim,True,\"Fable 5.1\\made\\fold-c2\\vet157469799\\REPORT.md; ENTRY.json (P, T0, depths, duration, RA/Dec/Tmag from TIC 8.2)\",,frozen corrected baseline,"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-next100/queue-seal.json",
+     "lines": [
+      676
+     ],
+     "snippet": [
+      "    \"157469799\","
+     ]
+    },
+    {
+     "file": "reviews/duet-findings/masses/tic-records.csv",
+     "lines": [
+      366
+     ],
+     "snippet": [
+      "157469799,1345750246115251840,8.94849,9.32502,9.61664,8.9025,6.79191,0.0263902,146.612,0.0104336,6171,126.442,4.14648,1.51769,0.0705025,1.177,3.00942,0.1068515,DWARF,0.495493621"
+     ]
+    },
+    {
+     "file": "reviews/novelty-reconciliation/chopard-coverage.csv",
+     "lines": [
+      100
+     ],
+     "snippet": [
+      "A,A98,157469799,,264.966173,41.314466,False,False,False,,"
+     ]
+    }
+   ],
+   "464315748": [
+    {
+     "file": "CHECKCARD.csv",
+     "lines": [
+      4
+     ],
+     "snippet": [
+      "B6,464315748,HD 171459,279.948863,-65.889326,8.009,T,6.3955,,1660.2395,1.27,,correction (VSX DSCT|GDOR 3.19721 d is the eclipse spacing); near-twin 12.7/13.4 ppt,2026-10-19T23:38:40Z,2026-10-20T01:25:13,0.0,418,\"lk.search_lightcurve(\"\"TIC 464315748\"\", author=\"\"QLP\"\").download_all()\","
+     ]
+    },
+    {
+     "file": "paper.html",
+     "lines": [
+      305
+     ],
+     "snippet": [
+      "<tr><td>B6</td><td>464315748</td><td>HD 171459</td><td>VSX DSCT|GDOR 3.19721 d</td><td>EB, <i>P</i> 6.3955 d, 12.7/13.4 ppt</td><td>3.19721 d is the eclipse spacing</td></tr>"
+     ]
+    },
+    {
+     "file": "reviews/2026-10-30-next70/queue-provenance.json",
+     "lines": [
+      277
+     ],
+     "snippet": [
+      "    \"464315748\","
+     ]
+    },
+    {
+     "file": "reviews/novelty-reconciliation/chopard-coverage.csv",
+     "lines": [
+      117
+     ],
+     "snippet": [
+      "A,B6,464315748,6436666383265499136,279.948863,-65.889326,False,False,False,,"
+     ]
+    }
+   ],
+   "1345750246115251840": [
+    {
+     "file": "catalogue/systems-table.csv",
+     "lines": [
+      93
+     ],
+     "snippet": [
+      "A98,confirmed,157469799,1345750246115251840,BD+45 2574 A,264.966173,41.314466,8.948,9.325,3.5063244,245,196,3.85,SB2C,3.50631,,83.47,Gaia-orbit period fold,Gaia-orbit period fold at P < 20 d,through 2026-11-05,no K note,Paper Table A1 gives no K note (Kostov et al. 2025 table 2); Gaia DR3 classifier"
+     ]
+    },
+    {
+     "file": "reviews/2026-11-05-catalogue-recovery/catalogues/positions-969.json",
+     "lines": [
+      73173
+     ],
+     "snippet": [
+      "\"GAIA\": \"1345750246115251840\","
+     ]
+    },
+    {
+     "file": "reviews/duet-findings/gaia-errors/fable51-nss-appointments.csv",
+     "lines": [
+      96
+     ],
+     "snippet": [
+      "A98,4338096422163308546,1345750246115251840,SB2C,,,,,,,,,,,,,,,,,,,,,,,3.5063077339015933,0.00014522397,-1.1932661504468307,0.009276351,,,-41.862052126263954,1.1407163,83.46584995832869,1.6261742,91.16353196300238,6.5574226,,,,,,,,,,,,,,,,1,1,1,1,,,63,\"(0.6367277, 0.5636128, 0.47373384, 0.84589285, "
+     ]
+    },
+    {
+     "file": "reviews/duet-findings/masses/tic-records.csv",
+     "lines": [
+      366
+     ],
+     "snippet": [
+      "157469799,1345750246115251840,8.94849,9.32502,9.61664,8.9025,6.79191,0.0263902,146.612,0.0104336,6171,126.442,4.14648,1.51769,0.0705025,1.177,3.00942,0.1068515,DWARF,0.495493621"
+     ]
+    }
+   ],
+   "428977802": [
+    {
+     "file": "reviews/2026-10-30-next70/shared-catalogues/c4-ebcats-out-original.txt",
+     "lines": [
+      293
+     ],
+     "snippet": [
+      "428977802 | none of the vetted/unvetted EB tables"
+     ]
+    },
+    {
+     "file": "reviews/novelty-reconciliation/evidence/bdada4ace8-c4-ebcats-out.txt",
+     "lines": [
+      293
+     ],
+     "snippet": [
+      "428977802 | none of the vetted/unvetted EB tables"
+     ]
+    }
+   ],
+   "323292655": [
+    {
+     "file": "reviews/2026-11-24-expanded-search/ffi-wider/field-selection.csv",
+     "lines": [
+      502
+     ],
+     "snippet": [
+      "2101,323292655,s0037|s0038|s0039|s0064|s0065|s0066,catalogue screen,False,False"
+     ]
+    }
+   ],
+   "6436666383265499136": [
+    {
+     "file": "reviews/novelty-reconciliation/chopard-coverage.csv",
+     "lines": [
+      117
+     ],
+     "snippet": [
+      "A,B6,464315748,6436666383265499136,279.948863,-65.889326,False,False,False,,"
+     ]
+    }
+   ]
+  },
+  "sha": "ca545df6f1d0a04585270b808c5edf7b3f59d2de"
+ },
+ "verdict": {
+  "TYC 7628-1267-1": {
+   "tic": 148478890,
+   "gaia": "5576469852185715200",
+   "role": "tier-2 TESS candidate",
+   "in_eba": false,
+   "eba_files": [],
+   "in_ijspeert2024_eb": false
+  },
+  "TYC 7628-1335-1": {
+   "tic": null,
+   "gaia": "5576469817825978240",
+   "role": "neighbour of TYC 7628-1267-1",
+   "in_eba": false,
+   "eba_files": [],
+   "in_ijspeert2024_eb": null
+  },
+  "TIC 172260153": {
+   "tic": 172260153,
+   "gaia": "2072226479451607680",
+   "role": "weak tier-2 TESS candidate",
+   "in_eba": false,
+   "eba_files": [],
+   "in_ijspeert2024_eb": false
+  },
+  "TIC 74104445": {
+   "tic": 74104445,
+   "gaia": "5919659832457887488",
+   "role": "weak tier-2 TESS candidate",
+   "in_eba": false,
+   "eba_files": [],
+   "in_ijspeert2024_eb": false
+  },
+  "HD 171459": {
+   "tic": 464315748,
+   "gaia": "6436666383265499136",
+   "role": "EbA control (CHECKCARD B6)",
+   "in_eba": true,
+   "eba_files": [
+    "CHECKCARD.csv",
+    "paper.html",
+    "reviews/2026-10-30-next70/queue-provenance.json",
+    "reviews/novelty-reconciliation/chopard-coverage.csv"
+   ],
+   "in_ijspeert2024_eb": false
+  },
+  "TIC 157469799": {
+   "tic": 157469799,
+   "gaia": "1345750246115251840",
+   "role": "EbA control (accepted A98)",
+   "in_eba": true,
+   "eba_files": [
+    "CHECKCARD.csv",
+    "accepted-systems.csv",
+    "catalogue/systems-table.csv",
+    "overview/systems.csv",
+    "paper.html",
+    "reviews/2026-10-30-next70/queue-provenance.json",
+    "reviews/2026-11-05-baseline-reconciliation/R689/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R690/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R691/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R692/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R693/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R694/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R695/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R696/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R697/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R698/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R699/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R700/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R701/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R702/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R703/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R704/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R705/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R706/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R707/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R708/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R709/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R710/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R711/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R712/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R713/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R714/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R715/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R716/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R717/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R718/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R719/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R720/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R721/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R722/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R723/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/R724/batch-shared/selection-time-ledger.csv",
+    "reviews/2026-11-05-baseline-reconciliation/known-removals/revised-identity-accounting.csv",
+    "reviews/2026-11-05-catalogue-recovery/catalogues/exact-labels.json",
+    "reviews/2026-11-05-catalogue-recovery/catalogues/positions-969.json",
+    "reviews/2026-11-05-next100/accepted-ledger.csv",
+    "reviews/2026-11-05-next100/queue-seal.json",
+    "reviews/duet-findings/gaia-errors/fable51-nss-appointments.csv",
+    "reviews/duet-findings/masses/tic-records.csv",
+    "reviews/novelty-reconciliation/chopard-coverage.csv"
+   ],
+   "in_ijspeert2024_eb": false
+  },
+  "TYC 3330-286-1": {
+   "tic": 428977802,
+   "gaia": "249989572195889664",
+   "role": "EbA control (review files)",
+   "in_eba": true,
+   "eba_files": [
+    "reviews/2026-10-30-next70/shared-catalogues/c4-ebcats-out-original.txt",
+    "reviews/novelty-reconciliation/evidence/bdada4ace8-c4-ebcats-out.txt"
+   ],
+   "in_ijspeert2024_eb": false
+  },
+  "HIP 27672": {
+   "tic": 306114087,
+   "gaia": "265213581990291840",
+   "role": "IJspeert 2024 control",
+   "in_eba": false,
+   "eba_files": [],
+   "in_ijspeert2024_eb": true
+  },
+  "RS Cha": {
+   "tic": 323292655,
+   "gaia": "5209024611054646272",
+   "role": "IJspeert 2024 control",
+   "in_eba": true,
+   "eba_files": [
+    "reviews/2026-11-24-expanded-search/ffi-wider/field-selection.csv"
+   ],
+   "in_ijspeert2024_eb": true
+  }
+ },
+ "grade": {
+  "E0_eba_controls": true,
+  "E0_obaf_controls": true,
+  "E1_complete": "SCAN_COMPLETE",
+  "E2_listed": [],
+  "E2_unlisted": [
+   "TYC 7628-1267-1",
+   "TYC 7628-1335-1",
+   "TIC 172260153",
+   "TIC 74104445"
+  ]
+ },
+ "finished": "2026-12-01T19:50:49Z"
+}
