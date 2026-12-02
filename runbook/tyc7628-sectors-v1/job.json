@@ -1,0 +1,17 @@
+{
+ "name": "tyc7628-sectors-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261202T062927Z-astrophysics/compete/tyc7628-sectors-v1/work",
+ "image": "python:3.12",
+ "setup": ["pip install --no-cache-dir --prefer-binary -r requirements.txt"],
+ "run": [
+  "python -m unittest -v test_tyc7628_sectors",
+  "python tyc7628_sectors.py --data-dir /data/pix --out-dir /out"
+ ],
+ "network": true,
+ "data_urls": [],
+ "data_key": "gaia-orbit-tess",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 120
+}
