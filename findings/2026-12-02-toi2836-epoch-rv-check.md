@@ -6,6 +6,11 @@ Follows findings/2026-12-02-toi2836-gaia-dr4-mass.md (v0.119.0), which used Gaia
 Data: data/dr4-transit-orbits/toi2836_epoch_rv.csv (39 epochs), data/dr4-transit-orbits/toi2836_rvfit.json.
 Code: toi2836_rvfit.py 0.1.0 + test_toi2836_rvfit.py (pins the values below, computed before the code existed).
 
+**Correction, 3 Dec 2026:** the prior-work section below is wrong about Binnenfeld et al. (2026). Their full text
+fits the same 39 Gaia velocities at the TESS period (K = 8.44 +- 0.66 km/s, conjunction offset -0.010 +- 0.012
+orbits) and was posted before this note. See the changelog at the end and
+findings/2026-12-03-toi2836-binnenfeld-overlap.md. The numbers in this note are unchanged.
+
 ## Why a second check
 The first note weighed TOI-2836.01's companion from the orbit Gaia's pipeline fitted to the star's velocities
 (K1 = 8.61 +- 0.70 km/s, 78 MJup). A Gaia SB1 orbit fitted to ~38 noisy velocities can be wrong. The test here
@@ -51,6 +56,7 @@ hand re-computation of Swc agreeing with the server to 1e-5. toi2836_rvfit.py re
 ## What this is and is not
 - New: a fit of the Gaia DR4 epoch velocities of TOI-2836 that uses only the TESS ephemeris, confirming that
   the velocity signal belongs to the transiting body and giving its mass, 76.5 MJup (68-85).
+  [3 Dec 2026: the fit itself is not new; Binnenfeld et al. (2026) published the same fit first. The mass is.]
 - Not independent data: the velocities are the same Gaia measurements the pipeline used; what is independent
   is the period and phase (from TESS). An outside spectrograph (e.g. the CHIRON spectra on ExoFOP from March
   2022) would give a fully independent K.
@@ -62,6 +68,16 @@ hand re-computation of Swc agreeing with the server to 1e-5. toi2836_rvfit.py re
 - Web searches "TOI-2836" / "TIC 144628120" / "TYC 7120-1741-1": no publication.
 - Binnenfeld et al. 2026, Gaia DR4 transiting candidates (A&A, https://doi.org/10.1051/0004-6361/202662746):
   vets candidates with Gaia and TESS photometry; the abstract reports no velocities or masses.
+  [Wrong; corrected 3 Dec 2026, see changelog.]
 - Gaia Collaboration, Sozzetti et al. 2026, DR4 exoplanet candidate catalogue (ESA summary,
   https://www.cosmos.esa.int/web/gaia/dr4-exoplanets): 1,007 transit and 40 RV candidates; TOI-2836 not named.
 - Tarrants & Mendes 2023 (https://arxiv.org/abs/2310.12380): TOIs vs Gaia DR3 orbits; this star had no DR3 orbit.
+
+## Changelog
+- 2026-12-03 ~11:20 UTC: Binnenfeld et al. 2026 (arXiv:2612.03385, posted 2 Dec 2026 08:21 UTC, accepted 29 Nov
+  2026), Sect. 4.2 and Table 1, fit circular orbits to the Gaia DR4 velocities of six TOIs at their TESS periods,
+  TOI-2836 among them: N_RV = 39, K = 8.44 +- 0.66 km/s, conjunction offset -0.010 +- 0.012 orbits, listed as
+  "evidence against a planetary interpretation", no mass given. Our K (8.42 +- 0.65) and phase (-0.0095 +- 0.012)
+  agree with theirs. The velocity detection at the TESS period is theirs first; the mass with the transit's
+  inclination, the comparison with Gaia's mass table, the controls and the CHIRON prediction remain ours.
+  Full account: findings/2026-12-03-toi2836-binnenfeld-overlap.md. No number above was changed.
