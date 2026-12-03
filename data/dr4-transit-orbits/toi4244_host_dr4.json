@@ -1,0 +1,55 @@
+{
+ "object": "TOI-4244.01 (TIC 393340920)",
+ "gaia_dr4_source_id": 5521987642291748608,
+ "retrieved_utc": "2026-12-03T22:30Z",
+ "source": "gaiadr4.gaia_source, ARI Heidelberg TAP (https://gaia.ari.uni-heidelberg.de/tap/sync), single-row query by source_id",
+ "gaia_dr4_gaia_source": {
+  "parallax_mas": 1.2022956725659495,
+  "parallax_error_mas": 0.0056288177,
+  "phot_g_mean_mag": 12.714623,
+  "bp_rp": 0.7071781,
+  "teff_K": 6722.3384,
+  "logg": 4.0304,
+  "mh": -0.4814,
+  "ag_mag": 0.3702,
+  "ebpminrp_mag": 0.1875,
+  "distance_gspphot_pc": 790.5667,
+  "rv_nb_transits": 43,
+  "fraction_double_lined": 0.0,
+  "phot_variable_best_class": "EP",
+  "ap_origin": "ap_xp"
+ },
+ "exofop_comparison": {
+  "tic_v8.2_teff_K": 12106,
+  "toi_catalogue_teff_K": 6310.3,
+  "toi_catalogue_radius_rsun": 1.61,
+  "period_d": 1.8665254,
+  "depth_ppm": 3606,
+  "duration_h": 3.109
+ },
+ "derived_by_hand": {
+  "note": "Arithmetic by AI agents working in MV2's name; no human expert has checked it. Parallax zero-point and limb darkening ignored.",
+  "distance_pc_from_parallax": 831.7,
+  "absolute_G": 2.744,
+  "bc_G_andrae2018": 0.083,
+  "luminosity_lsun": 5.82,
+  "radius_rsun": 1.78,
+  "mass_from_logg_msun": 1.24,
+  "a_over_rstar_at_1p24": 3.85,
+  "impact_parameter_from_duration": 0.65,
+  "sin_i": 0.986,
+  "companion_radius_rjup": 1.04
+ },
+ "companion_mass_from_binnenfeld_K": {
+  "K_kms": 10.42,
+  "K_err_kms": 2.10,
+  "K_reference": "Binnenfeld et al. 2026, arXiv:2612.03385, Table 1",
+  "assumptions": "circular orbit, sin i = 1",
+  "m2_mjup_by_host_mass": {
+   "1.10": 70.0,
+   "1.24": 75.7,
+   "1.40": 81.9
+  },
+  "m2_mjup_range_at_1.24_for_K_pm_1sigma": [59.9, 91.6]
+ }
+}
