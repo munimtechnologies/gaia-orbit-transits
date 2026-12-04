@@ -1,0 +1,15 @@
+{
+ "name": "dr4-ebd-diag-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261204T201923Z-astrophysics/compete/dr4-ebd-diag-v1/work",
+ "image": "python:3.12",
+ "setup": ["python fetch_frozen.py"],
+ "run": ["python -m unittest -v test_dr4_ebd_diag", "python -u dr4_ebd_diag.py --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "dr4-ebd-diag",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 180,
+ "host": "dell"
+}

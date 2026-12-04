@@ -1,0 +1,9 @@
+===== setup-01-python: python fetch_frozen.py
+dr4_eclipsing_bd.py 31040 9b6c1abeb1ba5be8d9a1611d3604fe70ada47be5d6e689bdf01b18efae3f511f
+test_dr4_eclipsing_bd.py 11071 9e607e57fe3ea9330f2887bce9beabf1518a03b88996e992499392b6f190bd46
+
+===== run-01-python: python -m unittest -v test_dr4_eclipsing_bd
+
+===== run-02-python: python -u dr4_eclipsing_bd.py --out-dir /out
+{"n_rows_b": 8193, "n_joined_b": 4254, "n_period_matched_b": 2737, "n_path_a": 5747, "null_mean_matches": 6.001, "n_bd_passing_gates": 0, "n_final": 0}
+{"H1": {"n_matched": 2737, "verdict": "PASS"}, "H2": {"observed": 2737, "null_mean": 6.001, "verdict": "PASS"}, "H3": {"n": 338, "n_within": 205, "fraction": 0.606508875739645, "verdict": "FAIL"}, "H4": {"n_candidates": 0, "source_ids": [], "verdict": "FAIL"}, "H5": {"verdict": "graded by hand after the job"}, "H6": {"n": 0, "verdict": "not gradable"}}

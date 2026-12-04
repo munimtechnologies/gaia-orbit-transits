@@ -1,0 +1,102 @@
+{
+ "version": "0.1.1",
+ "time_conventions": "vari_eclipsing_binary.reference_time and epoch obs_time_rv are BJD(TCB) - 2455197.5; nss t_periastron and eclipse_time_primary are days from J2017.5 (DR4 ref_epoch)",
+ "query_b": {
+  "server": "https://gea.esac.esa.int/tap-server/tap",
+  "mode": "sync",
+  "with_ap_xp": true,
+  "adql": "SELECT o.source_id, o.solution_type, o.period, o.period_error, o.t_periastron, o.t_periastron_error, o.eccentricity, o.arg_periastron, o.semi_amplitude_primary, o.semi_amplitude_primary_error, o.significance, o.inclination, o.g_luminosity_ratio, o.eclipse_time_primary, v.frequency, v.frequency_error, v.reference_time, v.model_type, v.global_ranking, v.derived_primary_ecl_phase, v.derived_primary_ecl_phase_error, v.derived_primary_ecl_depth, v.derived_primary_ecl_duration, v.derived_secondary_ecl_phase, v.derived_secondary_ecl_depth, v.frequency_rv_consistency_flag, g.ra, g.dec, g.parallax, g.parallax_error, g.phot_g_mean_mag, g.bp_rp, a.mass_flame, a.radius_flame, a.teff_gspphot FROM gaiadr4.nss_two_body_orbit AS o JOIN gaiadr4.vari_eclipsing_binary AS v ON v.source_id = o.source_id JOIN gaiadr4.gaia_source AS g ON g.source_id = o.source_id LEFT OUTER JOIN gaiadr4.ap_xp AS a ON a.source_id = o.source_id WHERE o.semi_amplitude_primary IS NOT NULL"
+ },
+ "query_a": {
+  "server": "https://gea.esac.esa.int/tap-server/tap",
+  "mode": "async",
+  "with_ap_xp": true,
+  "adql": "SELECT o.source_id, o.solution_type, o.period, o.period_error, o.t_periastron, o.t_periastron_error, o.eccentricity, o.arg_periastron, o.semi_amplitude_primary, o.semi_amplitude_primary_error, o.significance, o.inclination, o.g_luminosity_ratio, o.eclipse_time_primary, v.frequency, v.frequency_error, v.reference_time, v.model_type, v.global_ranking, v.derived_primary_ecl_phase, v.derived_primary_ecl_phase_error, v.derived_primary_ecl_depth, v.derived_primary_ecl_duration, v.derived_secondary_ecl_phase, v.derived_secondary_ecl_depth, v.frequency_rv_consistency_flag, g.ra, g.dec, g.parallax, g.parallax_error, g.phot_g_mean_mag, g.bp_rp, a.mass_flame, a.radius_flame, a.teff_gspphot FROM gaiadr4.nss_two_body_orbit AS o JOIN gaiadr4.gaia_source AS g ON g.source_id = o.source_id LEFT OUTER JOIN gaiadr4.vari_eclipsing_binary AS v ON v.source_id = o.source_id LEFT OUTER JOIN gaiadr4.ap_xp AS a ON a.source_id = o.source_id WHERE o.solution_type LIKE 'EclipsingSpectroSB1%' AND o.semi_amplitude_primary IS NOT NULL"
+ },
+ "n_rows_b": 8193,
+ "solution_types_b": {
+  "EclipsingSpectroSB1": 3243,
+  "SB2": 436,
+  "SB1": 3960,
+  "EclipsingSpectroSB2": 245,
+  "AstroSpectroSB1": 271,
+  "SB1ScanAngleK1": 23,
+  "AstroSpectroSB2": 12,
+  "SB2ScanAngleK1": 3
+ },
+ "n_joined_b": 4254,
+ "n_period_matched_b": 2737,
+ "ratio_counts_b": {
+  "1.0": 2399,
+  "2.0": 168,
+  "0.5": 170
+ },
+ "classes_b": {
+  "star": 2734,
+  "brown-dwarf": 3
+ },
+ "n_path_a": 5747,
+ "classes_a": {
+  "star": 5458,
+  "brown-dwarf": 234,
+  "planet-mass": 55
+ },
+ "null_mean_matches": 6.001,
+ "n_bd_passing_gates": 0,
+ "n_rv_checked": 0,
+ "n_final": 0,
+ "predictions": {
+  "H1": "Path B finds at least 1,500 Gaia DR4 eclipsing binaries whose single-lined orbit period matches the eclipse period (ratio 1, 2 or 1/2 within 0.1%)",
+  "H2": "Shuffling eclipse periods among the joined pairs (1,000 times) gives on average fewer than 1% as many matches as observed",
+  "H3": "Of ratio-1 path-B matches with K/sigma_K >= 5, an eclipse in the model and a gradable timing test, at least 75% have the primary eclipse within 0.05 orbits of the velocity conjunction",
+  "H4": "At least 3 brown-dwarf-mass companions (13-80 MJup) pass every gate of their path and the fixed-ephemeris epoch-velocity check",
+  "H5": "At least one H4 candidate has no published companion mass (graded by hand after the job: SIMBAD, ExoFOP, NASA Exoplanet Archive, arXiv/ADS)",
+  "H6": "Of period-matched systems that are hosts in the NASA Exoplanet Archive (pscomppars, within 3 arcsec, period within 1%), at least 80% have a Gaia mass within 3 sigma of the published mass (needs >= 3 controls)"
+ },
+ "grades": {
+  "H1": {
+   "n_matched": 2737,
+   "verdict": "PASS"
+  },
+  "H2": {
+   "observed": 2737,
+   "null_mean": 6.001,
+   "verdict": "PASS"
+  },
+  "H3": {
+   "n": 338,
+   "n_within": 205,
+   "fraction": 0.606508875739645,
+   "verdict": "FAIL"
+  },
+  "H4": {
+   "n_candidates": 0,
+   "source_ids": [],
+   "verdict": "FAIL"
+  },
+  "H5": {
+   "verdict": "graded by hand after the job"
+  },
+  "H6": {
+   "n": 0,
+   "verdict": "not gradable"
+  }
+ },
+ "final_candidates": [],
+ "bd_passing_gates_not_rv": [],
+ "controls": [],
+ "log": [
+  "https://gaia.ari.uni-heidelberg.de/tap async ap=True attempt 0 failed: TAP job timed out: https://gaia.ari.uni-heidelberg.de/tap/async/1796374976875",
+  "https://gaia.ari.uni-heidelberg.de/tap async ap=True attempt 1 failed: TAP job timed out: https://gaia.ari.uni-heidelberg.de/tap/async/1796380411268",
+  "https://gaia.ari.uni-heidelberg.de/tap sync ap=True attempt 0 failed: HTTP Error 400: 400",
+  "https://gaia.ari.uni-heidelberg.de/tap sync ap=True attempt 1 failed: HTTP Error 400: 400",
+  "https://gea.esac.esa.int/tap-server/tap async ap=True attempt 0 failed: TAP job https://gea.esac.esa.int/tap-server/tap/async/41953bfa-efdc-11f1-8bc2-bc97e148b76b-O ABORTED: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<uws:errorSummary xmlns:uws=\"http://www.ivoa.net/xml/UWS/v1.0\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi",
+  "https://gea.esac.esa.int/tap-server/tap async ap=True attempt 1 failed: TAP job https://gea.esac.esa.int/tap-server/tap/async/7519bc06-efdc-11f1-8bc2-bc97e148b76b-O ABORTED: <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<uws:errorSummary xmlns:uws=\"http://www.ivoa.net/xml/UWS/v1.0\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xs=\"http://www.w3.org/2001/XMLSchema\" xmlns:xsi",
+  "https://gea.esac.esa.int/tap-server/tap sync ap=True ok rows=8193",
+  "https://gaia.ari.uni-heidelberg.de/tap async ap=True attempt 0 failed: TAP job https://gaia.ari.uni-heidelberg.de/tap/async/1796386828053 ERROR: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://w",
+  "https://gaia.ari.uni-heidelberg.de/tap async ap=True attempt 1 failed: TAP job https://gaia.ari.uni-heidelberg.de/tap/async/1796389838933 ERROR: <?xml version=\"1.0\" encoding=\"utf-8\"?>\n<VOTABLE version=\"1.4\" xmlns=\"http://www.ivoa.net/xml/VOTable/v1.3\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:schemaLocation=\"http://www.ivoa.net/xml/VOTable/v1.3 http://w",
+  "https://gaia.ari.uni-heidelberg.de/tap sync ap=True attempt 0 failed: HTTP Error 400: 400",
+  "https://gaia.ari.uni-heidelberg.de/tap sync ap=True attempt 1 failed: HTTP Error 400: 400",
+  "https://gea.esac.esa.int/tap-server/tap async ap=True ok rows=5747"
+ ]
+}
