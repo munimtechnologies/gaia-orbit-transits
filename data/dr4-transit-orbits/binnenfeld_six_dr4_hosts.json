@@ -1,0 +1,40 @@
+{
+ "title": "Gaia DR4 host parameters and implied companion masses for the six TOIs flagged by Binnenfeld et al. (2026)",
+ "made_by": "AI agents working in MV2's name (Munim, Inc.); arithmetic by hand, no human expert has checked it",
+ "retrieved_utc": "2026-12-04T02:40Z",
+ "sources": {
+  "K_values": "Binnenfeld et al. 2026, arXiv:2612.03385, Table 1 (circular fits of Gaia DR4 epoch RVs at the TESS periods)",
+  "host_parameters": "gaiadr4.gaia_source via ARI Heidelberg TAP (https://gaia.ari.uni-heidelberg.de/tap/sync); 5.4 arcsec cone on the TIC position, brightest source taken (the only other source in each cone is G > 19.6)",
+  "ephemerides": "ExoFOP-TESS target JSON, read 2026-12-04"
+ },
+ "method": {
+  "radius": "R from L and Teff: d = 1/parallax (zero point ignored), M_G = G - DM - A_G, BC_G = +0.08 (Andrae et al. 2018 polynomial, 6,370-6,770 K), M_bol,sun = 4.74",
+  "host_mass": "M = g R^2 / G from GSP-Phot log g (log g errors of 0.1-0.2 dex make this uncertain by ~25-50%)",
+  "companion_mass": "f = 1.0361e-7 P[d] K[km/s]^3 Msun; solve m2^3 = f (M1 + m2)^2 with sin i = 1 and e = 0; 1 Msun = 1047.57 MJup; hand iteration, rounding about +-1 MJup",
+  "companion_radius": "sqrt(TESS depth) x R (no limb darkening, no dilution correction); grazing or diluted eclipses make this a rough value"
+ },
+ "objects": [
+  {"toi": "TOI-2836.01", "tic": 144628120, "gaia_dr4_source_id": "5595993948897473280", "G": 11.815486, "parallax_mas": 2.536131, "teff_K": 6509.16, "logg": 4.341, "mh": -0.1288, "ag": 0.1247, "fraction_double_lined": 0.0,
+   "period_d": 3.2379325, "K_kms": 8.44, "K_err_kms": 0.66, "gls_fap": "1e-10",
+   "R_rsun": 1.22, "M1_msun_from_logg": 1.18, "m2_mjup": 71.0, "m2_note": "MV2's own fixed-ephemeris K = 8.42 used here (Binnenfeld 8.44 gives +0.2); published article values: 76.5 at the TIC host mass 1.322, 72.1 at Gaia's nss_masses host 1.21"},
+  {"toi": "TOI-4244.01", "tic": 393340920, "gaia_dr4_source_id": "5521987642291748608", "G": 12.714623, "parallax_mas": 1.202296, "teff_K": 6722.34, "logg": 4.0304, "mh": -0.4814, "ag": 0.3702, "fraction_double_lined": 0.0,
+   "period_d": 1.8665254, "K_kms": 10.42, "K_err_kms": 2.10, "gls_fap": "0.5",
+   "R_rsun": 1.78, "M1_msun_from_logg": 1.24, "m2_mjup": 75.7, "m2_mjup_K_pm1sigma": [59.9, 91.6], "Rp_rjup": 1.04,
+   "m2_note": "from data/dr4-transit-orbits/toi4244_host_dr4.json (3 Dec)"},
+  {"toi": "TOI-5768.01", "tic": 470990157, "gaia_dr4_source_id": "4535575800631033216", "G": 13.210731, "parallax_mas": 1.073182, "teff_K": 6370.37, "logg": 4.0872, "mh": -0.0582, "ag": 0.2339, "fraction_double_lined": 0.0,
+   "period_d": 3.7749324, "depth_ppm": 5920, "duration_h": 3.902, "K_kms": 9.94, "K_err_kms": 2.32, "gls_fap": "0.5",
+   "L_lsun": 4.09, "R_rsun": 1.66, "M1_msun_from_logg": 1.23, "m2_mjup": 91.5, "m2_mjup_K_pm1sigma": [69.3, 114.1], "Rp_rjup": 1.27},
+  {"toi": "TOI-2757.01", "tic": 147125706, "gaia_dr4_source_id": "2949307897034579072", "G": 13.0060425, "parallax_mas": 1.189099, "teff_K": 6763.46, "logg": 4.2457, "mh": -0.0282, "ag": 0.2668, "fraction_double_lined": 0.0,
+   "period_d": 3.4813976, "depth_ppm": 21800, "duration_h": 2.694, "K_kms": 16.19, "K_err_kms": 6.05, "gls_fap": "1",
+   "L_lsun": 4.15, "R_rsun": 1.48, "M1_msun_from_logg": 1.41, "m2_mjup": 162.8, "m2_mjup_K_pm1sigma": [99.3, 229.4], "Rp_rjup": 2.18,
+   "note": "Binnenfeld's GLS false-alarm probability is ~1, so the amplitude is weak (2.7 sigma); TIC contamination ratio 0.237, so the undiluted depth and radius are larger. Two Keck/HIRES spectra (26 Nov 2021) are logged on ExoFOP without velocities."},
+  {"toi": "TOI-3793.01", "tic": 29105766, "gaia_dr4_source_id": "925553396315666816", "G": 13.532973, "parallax_mas": 1.050422, "teff_K": 6511.44, "logg": 4.2406, "mh": -0.1884, "ag": 0.2007, "fraction_double_lined": 0.0,
+   "period_d": 3.25513153, "depth_ppm": 14394, "duration_h": 2.344, "K_kms": 22.60, "K_err_kms": 7.12, "gls_fap": "1e-2",
+   "L_lsun": 3.08, "R_rsun": 1.38, "M1_msun_from_logg": 1.21, "m2_mjup": 207.0, "m2_mjup_K_pm1sigma": [137.3, 281.3], "Rp_rjup": 1.65,
+   "note": "ExoFOP comment: v-shaped transit"},
+  {"toi": "TOI-6115.01", "tic": 120115768, "gaia_dr4_source_id": "1957252060336151296", "G": 13.774569, "parallax_mas": 0.890366, "teff_K": 6518.50, "logg": 4.1784, "mh": -0.2386, "ag": 0.2905, "fraction_double_lined": 0.0,
+   "period_d": 3.5529033, "depth_ppm": 17309, "duration_h": 1.722, "K_kms": 27.85, "K_err_kms": 4.54, "gls_fap": "0.1",
+   "L_lsun": 3.73, "R_rsun": 1.51, "M1_msun_from_logg": 1.26, "m2_mjup": 276.9, "m2_mjup_K_pm1sigma": [227.0, 328.7], "Rp_rjup": 1.98,
+   "note": "Binnenfeld et al. dropped one outlier velocity; 1.7 h duration on a 1.5 Rsun star suggests a grazing eclipse, so the radius is a lower bound"}
+ ]
+}
