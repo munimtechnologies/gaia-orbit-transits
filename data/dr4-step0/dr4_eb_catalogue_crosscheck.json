@@ -1,0 +1,37 @@
+{
+ "what": "Non-binding cross-check, done by hand on 4 Dec 2026 after the frozen grades were final: is each star MV2 flagged before Gaia DR4 listed in Gaia DR4's own eclipsing-binary table (gaiadr4.vari_eclipsing_binary), and at which period? Rows come from dr4_step0.json (vari_eclipsing_binary_rows), downloaded by job dr4-step0-v1 on 4 Dec 2026. P_eb = 1 / frequency. 'match' = P_eb / P_ours within 0.1% of 1 or 2 (the tolerance of the frozen eclipsing-BD search).",
+ "made_by": "MV2, Munim, Inc.; made with AI agents working in his name; not checked by a human expert",
+ "licence": "CC BY 4.0",
+ "p_ours_source": "frozen ephemerides of findings/2026-11-29-dr4-oos-eclipse-prereg.md (A, O), findings/2026-11-29-neowise-pair-dr4-prereg.md (NEOWISE pair) and the binding ephemeris of findings/2026-12-01-dr4-k3-followup-prereg.md (U, V: DR4 orbit if any, else DR3)",
+ "rows": [
+  {"id": "A1", "star": "HD 125386A", "gaia": "5854558019550047872", "p_ours": 3.6734169, "dr4_eb_listed": false, "p_eb": null, "ratio": null, "match": null},
+  {"id": "A2", "star": "TYC 2091-796-1", "gaia": "4576721896566803072", "p_ours": 12.421463, "dr4_eb_listed": false, "p_eb": null, "ratio": null, "match": null},
+  {"id": "A3", "star": "UCAC4 468-115332", "gaia": "4289848214689460736", "p_ours": 5.358483, "dr4_eb_listed": true, "p_eb": 3.39914, "ratio": 0.6343, "match": false},
+  {"id": "A4", "star": "UCAC4 544-021692", "gaia": "3350386649103238016", "p_ours": 7.245074, "dr4_eb_listed": true, "p_eb": 7.24476, "ratio": 1.0000, "match": true},
+  {"id": "O1", "star": "UCAC4 583-070217", "gaia": "4535010166315168640", "p_ours": 3.100431, "dr4_eb_listed": true, "p_eb": 3.10046, "ratio": 1.0000, "match": true},
+  {"id": "O2", "star": "UCAC4 677-002225", "gaia": "391817260687992960", "p_ours": 11.36306, "dr4_eb_listed": false, "p_eb": null, "ratio": null, "match": null},
+  {"id": "O3", "star": "UCAC4 153-142748", "gaia": "5890772462234597504", "p_ours": 6.03788306, "dr4_eb_listed": true, "p_eb": 6.03874, "ratio": 1.0001, "match": true},
+  {"id": "O4", "star": "UCAC4 174-122012 (withdrawn after NEOWISE)", "gaia": "5893422117806670464", "p_ours": 7.33982423, "dr4_eb_listed": true, "p_eb": 14.67872, "ratio": 1.9999, "match": true},
+  {"id": "O5", "star": "UCAC4 162-129072 (withdrawn after NEOWISE)", "gaia": "5891565832921994240", "p_ours": 5.40044161, "dr4_eb_listed": true, "p_eb": 28.9654, "ratio": 5.3635, "match": false},
+  {"id": "U1", "star": "Gaia DR3 2000830001125603968", "gaia": "2000830001125603968", "p_ours": 3.3597641, "dr4_eb_listed": true, "p_eb": 3.35972, "ratio": 1.0000, "match": true},
+  {"id": "U2", "star": "Gaia DR3 4318964656978448768", "gaia": "4318964656978448768", "p_ours": 1.9958142, "dr4_eb_listed": true, "p_eb": 1.99579, "ratio": 1.0000, "match": true},
+  {"id": "U3", "star": "Gaia DR3 5593964250420651904", "gaia": "5593964250420651904", "p_ours": 5.2897420, "dr4_eb_listed": true, "p_eb": 10.57961, "ratio": 2.0000, "match": true},
+  {"id": "U4", "star": "Gaia DR3 5788341516611358720", "gaia": "5788341516611358720", "p_ours": 7.8408182, "dr4_eb_listed": true, "p_eb": 15.68350, "ratio": 2.0002, "match": true},
+  {"id": "V1", "star": "Gaia DR3 1981522645662869504 (VSX: ASASSN-V J215733.02+532636.5, type YSO, no period)", "gaia": "1981522645662869504", "p_ours": 4.6171794, "dr4_eb_listed": true, "p_eb": 4.61767, "ratio": 1.0001, "match": true},
+  {"id": "V2", "star": "Gaia DR3 3331368263337545984", "gaia": "3331368263337545984", "p_ours": 12.9822768, "dr4_eb_listed": true, "p_eb": 11.88840, "ratio": 0.9157, "match": false},
+  {"id": "V3", "star": "Gaia DR3 3699571785236018944", "gaia": "3699571785236018944", "p_ours": 12.0001755, "dr4_eb_listed": false, "p_eb": null, "ratio": null, "match": null},
+  {"id": "V4", "star": "Gaia DR3 4118543341091840512", "gaia": "4118543341091840512", "p_ours": 12.0510808, "dr4_eb_listed": false, "p_eb": null, "ratio": null, "match": null},
+  {"id": "V5", "star": "Gaia DR3 5742769435400278528", "gaia": "5742769435400278528", "p_ours": 5.5858245, "dr4_eb_listed": false, "p_eb": null, "ratio": null, "match": null},
+  {"id": "N1", "star": "TYC 3384-347-1", "gaia": "968093290740779008", "p_ours": 4.000757, "dr4_eb_listed": true, "p_eb": 4.00075, "ratio": 1.0000, "match": true},
+  {"id": "N2", "star": "TYC 1316-1554-1", "gaia": "3350075697770930304", "p_ours": 1.6261734, "dr4_eb_listed": true, "p_eb": 1.62617, "ratio": 1.0000, "match": true}
+ ],
+ "totals": {"flagged_stars": 20, "listed_at_our_period_or_twice": 11, "listed_at_other_period": 3, "not_listed": 6},
+ "report_only_not_flagged": [
+  {"star": "TYC 7628-1267-1", "gaia": "5576469852185715200", "dr4_orbit": "SB2, P = 7.24121 d", "p_eb": 7.3530},
+  {"star": "HD 125386 B", "gaia": "5854558023859109760", "dr4_eb_listed": false}
+ ],
+ "catalogue_checks_4_dec_2026": {
+  "V1": "VizieR B/vsx: ASASSN-V J215733.02+532636.5, type YSO, no period, 0.04 arcsec; no row in TESS EBs (J/ApJS/258/16) or ASAS-SN g-band variables (J/MNRAS/519/5271) within 30 arcsec; web search on the name: nothing",
+  "U1": "VizieR B/vsx: 'Gaia DR3 2000830001125603968', type VAR, period 0.0249236 d, 0.29 arcsec; no row in TESS EBs or ASAS-SN g-band variables within 30 arcsec; web search on the Gaia id: nothing"
+ }
+}
