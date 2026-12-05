@@ -1,0 +1,44 @@
+[
+ {
+  "name": "tess_gaia_dr3_predictions_v1/README.md",
+  "size": 2503,
+  "lines": 40,
+  "header": "# Eclipses at predicted times: Gaia DR3 orbits as a prior for long-period companions in TESS (predictions made before Gaia DR4)"
+ },
+ {
+  "name": "tess_gaia_dr3_predictions_v1/SHA256SUMS",
+  "size": 515,
+  "lines": 6,
+  "header": "a89a941148c271fff6e222fa26795442b87ac7dd02b16f9865208397078d9fb8  README.md"
+ },
+ {
+  "name": "tess_gaia_dr3_predictions_v1/eclipsing_systems.csv",
+  "size": 59353,
+  "lines": 128,
+  "header": "TIC,Gaia_DR3,group,nss_solution_type,rank,Tmag,P_Gaia,e_Gaia,class,n_events,ref_conj,depth,T14,known_EB,TOI,new,final_sample,excluded_reason,flag_primary,Tc,Tc_lo,Tc_hi,P,P_lo,P_hi,e,e_lo,e_hi,omega,omega_lo,omega_hi,inc,inc_lo,inc_hi,b1,b1_lo,b1_hi,b2,b2_lo,b2_hi,k,k_lo,k_hi,J,J_lo,J_hi,R1,R1_lo,R1_hi,M1,M1_lo,M1_hi,R2,R2_lo,R2_hi,M2,M2_lo,M2_hi,T2,T2_lo,T2_hi,a,a_lo,a_hi,chi2_red,z_Gaia_max"
+ },
+ {
+  "name": "tess_gaia_dr3_predictions_v1/eclipsing_systems.ecsv",
+  "size": 146526,
+  "lines": 206,
+  "header": "# %ECSV 1.0"
+ },
+ {
+  "name": "tess_gaia_dr3_predictions_v1/searched_stars.csv",
+  "size": 178636,
+  "lines": 2303,
+  "header": "source_id,TIC,group,tier,rank,period"
+ },
+ {
+  "name": "tess_gaia_dr3_predictions_v1/substellar_sample.csv",
+  "size": 120186,
+  "lines": 772,
+  "header": "TIC,Gaia_DR3,nss_solution_type,P_Gaia,e_Gaia,cosi,e_cosi,Tmag,ruwe,R1,M1_logg,M1,M1_replaced,M2,substellar,overluminous,P_geo,C_tr,E,searched,observed"
+ },
+ {
+  "name": "tess_gaia_dr3_predictions_v1/substellar_sample.ecsv",
+  "size": 209519,
+  "lines": 803,
+  "header": "# %ECSV 1.0"
+ }
+]

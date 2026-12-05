@@ -1,0 +1,14 @@
+{
+ "name": "a3-period-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261205T082333Z-astrophysics/compete/a3-period-v1/work",
+ "image": "python:3.12",
+ "setup": ["pip install --no-cache-dir numpy"],
+ "run": ["python -m unittest -v test_a3_period", "python -u a3_period.py --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "a3-period",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 90
+}

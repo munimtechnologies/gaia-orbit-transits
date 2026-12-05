@@ -1,0 +1,14 @@
+{
+ "version": "0.1.0",
+ "url": "https://zenodo.org/api/records/24547891/files/tess_gaia_dr3_predictions_v1.zip/content",
+ "bytes": 281466,
+ "md5": "c1e941d762c1510e19d0d825c7fdf608",
+ "md5_expected": "c1e941d762c1510e19d0d825c7fdf608",
+ "md5_ok": true,
+ "sha256": "d5caeed198ee783ac9f6de494efea040e525cdb0135f369f5408ed11517e1fc3",
+ "n_members": 7,
+ "stars_checked": 20,
+ "stars_found": [],
+ "matches": {},
+ "made_by": "MV2, Munim, Inc.; AI agents working in his name; not checked by a human expert"
+}
