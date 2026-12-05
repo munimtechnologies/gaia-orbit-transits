@@ -1,0 +1,45 @@
+{
+ "what": "Exploratory counts (not pre-registered) of Gaia DR4 single-lined spectroscopic orbits (gaiadr4.nss_two_body_orbit, solution_type = 'SB1') by period and eccentricity, and of their overlap with Gaia DR4's eclipsing-binary table and variability classifier. Each number is one ADQL count run by hand on the ESA Gaia TAP sync service (https://gea.esac.esa.int/tap-server/tap) on 5 Dec 2026 between 00:40 and 01:10 UTC; the query text is given for each.",
+ "made_by": "MV2, Munim, Inc.; made with AI agents working in his name; not checked by a human expert",
+ "licence": "CC BY 4.0",
+ "purpose": "Diagnose why pre-registered prediction H3 of the eclipsing-brown-dwarf search failed (findings/2026-12-04-dr4-eclipsing-bd-graded.md): are short-period SB1 eccentricities in DR4 often unphysical?",
+ "all_sb1": {"query": "SELECT COUNT(*), AVG(eccentricity) FROM gaiadr4.nss_two_body_orbit WHERE solution_type='SB1'", "n": 356545, "e_mean": 0.2598},
+ "by_period": [
+  {"period_d": "<0.5", "n": 3099, "e_mean": 0.3292},
+  {"period_d": "0.5-1", "n": 9892, "e_mean": 0.3189},
+  {"period_d": "1-2", "n": 19343, "e_mean": 0.2841},
+  {"period_d": "2-5", "n": 44466, "e_mean": 0.1989, "n_e_gt_0.2": 16001},
+  {"period_d": "5-10", "n": 40959, "e_mean": 0.1759, "n_e_gt_0.2": 13294},
+  {"period_d": "10-30", "n": 55088, "e_mean": 0.2674}
+ ],
+ "period_lt_2d": {"n": 32334, "n_e_gt_0.2": 20259, "n_e_gt_0.2_and_e_gt_3sigma": 16865, "solution_type_SB1C_rows": 0},
+ "period_0.5_to_2d": {
+  "n_all": 29235,
+  "n_e_gt_0.2": 17982,
+  "n_e_lt_0.05": 3154,
+  "eclipsing_period_matched": {
+   "query": "JOIN gaiadr4.vari_eclipsing_binary v ON v.source_id=o.source_id WHERE ABS(o.period*v.frequency-1.0)<0.01",
+   "n": 1887, "e_mean": 0.1008, "n_e_gt_0.2": 219
+  },
+  "classifier_Ovr_best_class": {
+   "query": "JOIN gaiadr4.vari_classifier_result c ON c.source_id=o.source_id WHERE c.classifier_name='Ovr' GROUP BY c.classifier_best_class_name",
+   "e_gt_0.2": {"(blank)": 3169, "LPV": 1451, "SOLARLIKE": 595, "ECL": 544, "CP": 52, "DSCT|SXPHE": 28, "RR": 27, "ELL": 25, "CEP": 21, "YSO": 18, "SPB": 15, "BE|GCAS": 8, "RS": 3, "ACV": 3, "BCEP": 2, "GDOR": 1, "SYST": 1, "ACYG": 1, "L": 1},
+   "e_lt_0.05": {"(blank)": 1018, "ECL": 892, "SOLARLIKE": 487, "LPV": 27, "CP": 10, "ELL": 5, "DSCT|SXPHE": 4, "GDOR": 3, "YSO": 1, "RR": 1, "CV": 1, "SPB": 1, "S": 1, "ACV": 1, "EP": 1, "CEP": 1}
+  }
+ },
+ "period_lt_0.5d_eclipsing_joined_any_period": {"n": 72, "e_mean": 0.1869},
+ "derived": {
+  "share_e_gt_0.2_all_0.5_2d": "17982/29235 = 61.5%",
+  "share_e_gt_0.2_eclipsing_matched_0.5_2d": "219/1887 = 11.6%",
+  "LPV_share_of_Ovr_classified_e_gt_0.2": "1451/5965 = 24.3%",
+  "LPV_share_of_Ovr_classified_e_lt_0.05": "27/2454 = 1.1%",
+  "ECL_share_of_Ovr_classified_e_gt_0.2": "544/5965 = 9.1%",
+  "ECL_share_of_Ovr_classified_e_lt_0.05": "892/2454 = 36.3%"
+ },
+ "caveats": [
+  "Counts copied by hand from CSV replies read through a web-reading tool; reproduce with the queries before citing.",
+  "Ovr is one of several classifier rows per source; only Ovr is counted in the class tables.",
+  "No error or significance cut except where stated; the DR4 black-hole paper (arXiv:2612.04279) uses significance > 20, rv_n_good_obs_primary > 20, grvs_mag < 13.5.",
+  "The eclipse-matched sample uses |P_orbit * f_eclipse - 1| < 0.01, i.e. ratio 1 only."
+ ]
+}

@@ -1,15 +1,12 @@
 {
  "name": "banyal-overlap-v1",
  "kind": "compete",
- "workdir": "folder holding overlap_check.py and test_overlap_check.py",
+ "workdir": "E:/MV2-Pursuit/work/20261205T003131Z-astrophysics/compete/banyal-overlap-v1/work",
  "image": "python:3.12",
  "setup": [],
- "run": [
-  "python -m unittest -v test_overlap_check",
-  "python overlap_check.py --self-test",
-  "python overlap_check.py --out-dir /out"
- ],
+ "run": ["python -m unittest -v test_banyal_overlap", "python -u banyal_overlap.py --out-dir /out"],
  "network": true,
+ "data_urls": [],
  "data_key": "banyal-overlap",
  "cpu": 1,
  "memory_gb": 0.5,

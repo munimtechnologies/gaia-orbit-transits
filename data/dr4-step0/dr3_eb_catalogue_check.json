@@ -1,0 +1,11 @@
+{
+ "what": "Non-binding check, done by hand on 5 Dec 2026 about 00:55 UTC after the frozen step-0 grades were final: is any of the 20 stars MV2 flagged before Gaia DR4 listed in the Gaia DR3 eclipsing-binary catalogue (gaiadr3.vari_eclipsing_binary; Mowlavi et al. 2023, A&A 674, A16)?",
+ "made_by": "MV2, Munim, Inc.; made with AI agents working in his name; not checked by a human expert",
+ "licence": "CC BY 4.0",
+ "service": "https://gea.esac.esa.int/tap-server/tap/sync",
+ "query": "SELECT source_id, 1.0/frequency AS p_eb, model_type FROM gaiadr3.vari_eclipsing_binary WHERE source_id IN (5854558019550047872, 4576721896566803072, 4289848214689460736, 3350386649103238016, 4535010166315168640, 391817260687992960, 5890772462234597504, 5893422117806670464, 5891565832921994240, 2000830001125603968, 4318964656978448768, 5593964250420651904, 5788341516611358720, 1981522645662869504, 3331368263337545984, 3699571785236018944, 4118543341091840512, 5742769435400278528, 968093290740779008, 3350075697770930304)",
+ "rows_returned": 0,
+ "positive_control": {"query": "same table, source_id IN (5854558019550047872, 6061832939404216448, 3350075697770930304, 968093290740779008)", "rows_returned": 1, "row": "6061832939404216448, p_eb 0.3154994406643425 (a DR3 eclipsing binary picked from the table itself)"},
+ "result": "None of the 20 flagged stars is in the Gaia DR3 eclipsing-binary catalogue. 14 of them are in Gaia DR4's (data/dr4-step0/dr4_eb_catalogue_crosscheck.json), 11 at our period or twice it.",
+ "star_ids_from": "data/dr4-step0/dr4_eb_catalogue_crosscheck.json"
+}
