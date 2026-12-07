@@ -1,0 +1,14 @@
+{
+ "name": "dr4-ecc-eclipse-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261207T081328Z-astrophysics/compete/dr4-ecc-eclipse-v1/work",
+ "image": "python:3.12",
+ "setup": ["pip install --no-cache-dir pyvo astropy numpy requests"],
+ "run": ["python -m unittest -v test_dr4_ecc_eclipse", "python -u dr4_ecc_eclipse.py --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "dr4-ecc-eclipse",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 300
+}
