@@ -1,0 +1,117 @@
+{
+ "version": "0.1.0",
+ "star": "UCAC4 468-115332",
+ "gaia": "4289848214689460736",
+ "PA": 5.358483,
+ "PB": 3.3991412708699915,
+ "results": {
+  "gaia_dr4_G": {
+   "error": "download failed: HTTP Error 503: Service Unavailable"
+  },
+  "ztf_g": {
+   "label": "ztf_g",
+   "n": 404,
+   "n_faint": 11,
+   "m0": 12.5333,
+   "robust_sigma": 0.021,
+   "faint_threshold": 0.063,
+   "null_p99": 0.364,
+   "null_median": 0.182,
+   "PA": {
+    "P": 5.358483,
+    "C": 1.0,
+    "centre_phase": 0.35,
+    "percentile": 100.0
+   },
+   "PB": {
+    "P": 3.3991412708699915,
+    "C": 0.273,
+    "centre_phase": 0.55,
+    "percentile": 77.2
+   },
+   "masked_PB": {
+    "pa_windows": [
+     0.35,
+     0.025
+    ],
+    "n_faint_left": 0,
+    "C": 0.0,
+    "percentile": null
+   },
+   "exploratory_secondary_by_year": {},
+   "scan_top10": [
+    {
+     "P": 5.358402,
+     "n_in_window": 11,
+     "frac": 1.0
+    },
+    {
+     "P": 2.679294,
+     "n_in_window": 11,
+     "frac": 1.0
+    },
+    {
+     "P": 1.786159,
+     "n_in_window": 10,
+     "frac": 0.909
+    },
+    {
+     "P": 1.339638,
+     "n_in_window": 8,
+     "frac": 0.727
+    },
+    {
+     "P": 0.85819,
+     "n_in_window": 7,
+     "frac": 0.636
+    },
+    {
+     "P": 0.759868,
+     "n_in_window": 7,
+     "frac": 0.636
+    },
+    {
+     "P": 0.998673,
+     "n_in_window": 6,
+     "frac": 0.545
+    },
+    {
+     "P": 1.021852,
+     "n_in_window": 6,
+     "frac": 0.545
+    },
+    {
+     "P": 0.893119,
+     "n_in_window": 6,
+     "frac": 0.545
+    },
+    {
+     "P": 1.262618,
+     "n_in_window": 6,
+     "frac": 0.545
+    }
+   ],
+   "scan_n_freq": 107746
+  },
+  "ztf_r": {
+   "error": "fewer than 10 epochs",
+   "n": 0
+  }
+ },
+ "made_by": "MV2, Munim, Inc.; AI agents working in his name; not checked by a human expert",
+ "ztf_meta": {
+  "g": {
+   "rows": 520,
+   "kept_catflags0": 404,
+   "oids": [
+    "1483115400020752",
+    "489106400042461"
+   ]
+  },
+  "r": {
+   "rows": 0,
+   "kept_catflags0": 0,
+   "oids": []
+  }
+ }
+}

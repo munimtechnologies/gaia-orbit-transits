@@ -1,0 +1,14 @@
+{
+ "name": "toi-dr4-orbits-v4",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261206T151500Z-astrophysics/compete/toi-dr4-orbits-v4/work",
+ "image": "python:3.12",
+ "setup": ["pip install --no-cache-dir pyvo astropy numpy", "python fetch_frozen.py 0.1.0 toi_dr4_orbits.py test_toi_dr4_orbits.py"],
+ "run": ["python -m unittest -v test_toi_dr4_orbits test_transport_v4", "python -u run_transport_v4.py --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "toi-dr4-orbits",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 600
+}

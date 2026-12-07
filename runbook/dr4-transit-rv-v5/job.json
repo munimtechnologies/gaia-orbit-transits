@@ -1,0 +1,14 @@
+{
+ "name": "dr4-transit-rv-v5",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261207T034328Z-astrophysics/compete/dr4-transit-rv-v5/work",
+ "image": "python:3.12",
+ "setup": ["python fetch_frozen.py 0.1.0 dr4_transit_rv.py test_dr4_transit_rv.py"],
+ "run": ["python -m unittest -v test_dr4_transit_rv test_transport_v4 test_transport_v5", "python -u run_transport_v5.py --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "dr4-transit-rv",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 780
+}

@@ -1,0 +1,75 @@
+{
+ "version": "0.1.0",
+ "frozen_module": "0.1.1",
+ "exploratory": true,
+ "log": [
+  "http://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxComponentSwap.zip attempt 0: <urlopen error [Errno 110] Connection timed out>",
+  "http://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxComponentSwap.zip attempt 1: <urlopen error [Errno 110] Connection timed out>",
+  "http://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxComponentSwap.zip attempt 2: <urlopen error [Errno 110] Connection timed out>",
+  "https://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxComponentSwap.zip ok ids=686",
+  "http://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxExcludedSrcs.zip attempt 0: <urlopen error [Errno 110] Connection timed out>",
+  "http://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxExcludedSrcs.zip attempt 1: <urlopen error [Errno 110] Connection timed out>",
+  "http://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxExcludedSrcs.zip attempt 2: <urlopen error [Errno 110] Connection timed out>",
+  "https://anonftp.cosmos.esa.int/pub/GAIA_PUBLIC_DATA/Gaia_DR4/gaia-dr4-known-issue-NSSEclipsingSpectroSBxExcludedSrcs.zip ok ids=560",
+  "ESA sync ok rows=5747",
+  "ESA sync attempt 0 failed: HTTP Error 408: 408",
+  "ESA sync ok rows=8193"
+ ],
+ "issue_list_sizes": {
+  "swap": 686,
+  "excluded": 560
+ },
+ "Q3": {
+  "n_path_a": 5747,
+  "n_substellar": 289,
+  "n_substellar_with_depth": 286,
+  "min_r2_rsun_substellar": 0.3271803603814972,
+  "n_substellar_lumratio_gt_0.01": 283,
+  "substellar_in_swap": 258,
+  "all_path_a_in_swap": 582,
+  "substellar_not_in_any_list": 2,
+  "substellar_in_excluded": 29,
+  "all_path_a_in_excluded": 535
+ },
+ "Q1_Q2": {
+  "n_pool": 362,
+  "n_within_frozen": 223,
+  "check_offsets_agree_with_frozen": 362,
+  "by_eccentricity": {
+   "0.00-0.05": {
+    "n": 16,
+    "near_primary_behind": 10,
+    "near_opposite_only": 5,
+    "near_neither": 1,
+    "n_with_secondary_phase": 14,
+    "median_phot_sep": 0.00475079000000006,
+    "median_spec_sep": 0.010179726156442859,
+    "phot_circular_but_spec_eccentric": 0,
+    "phot_spec_agree_0.02": 12
+   },
+   "0.05-0.20": {
+    "n": 137,
+    "near_primary_behind": 113,
+    "near_opposite_only": 14,
+    "near_neither": 10,
+    "n_with_secondary_phase": 128,
+    "median_phot_sep": 0.010757485000000011,
+    "median_spec_sep": 0.04760061636172297,
+    "phot_circular_but_spec_eccentric": 26,
+    "phot_spec_agree_0.02": 58
+   },
+   "0.20-1.00": {
+    "n": 209,
+    "near_primary_behind": 100,
+    "near_opposite_only": 26,
+    "near_neither": 83,
+    "n_with_secondary_phase": 186,
+    "median_phot_sep": 0.02632455499999997,
+    "median_spec_sep": 0.1372221792373174,
+    "phot_circular_but_spec_eccentric": 57,
+    "phot_spec_agree_0.02": 47
+   }
+  },
+  "short_period_lt3d_e_ge_0.2": 87
+ }
+}

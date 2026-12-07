@@ -1,0 +1,14 @@
+{
+ "name": "a3-tess-v2",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261207T034328Z-astrophysics/compete/a3-tess-v2/work",
+ "image": "python:3.12",
+ "setup": ["pip install --no-cache-dir numpy astropy", "python fetch_frozen_flat.py 0.1.0 runbook/a3-tess-v1/a3_tess.py runbook/a3-tess-v1/test_a3_tess.py"],
+ "run": ["python -m unittest -v test_a3_tess", "python -u a3_tess.py --out-dir /out --cache-dir /data/tesscut"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "a3-tess",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 150
+}
