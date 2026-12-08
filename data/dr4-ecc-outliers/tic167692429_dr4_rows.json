@@ -1,0 +1,46 @@
+{
+ "about": "Gaia DR4 rows for TIC 167692429 (Gaia DR4/DR3 source_id 5286334086804980608) and TIC 258389327 (TOI-2271.01, source_id 2251095198530549120), retrieved 2026-12-08 from the ESA Gaia TAP sync service (https://gea.esac.esa.int/tap-server/tap/sync, FORMAT=csv) and transcribed here. Exploratory follow-up of the dr4-ecc-eclipse outliers; not part of any frozen pre-registration. MV2 of Munim, Inc.; made with AI agents working in his name. CC BY 4.0.",
+ "queries": [
+  "SELECT solution_type, parallax, parallax_error, period, period_error, eccentricity, eccentricity_error, arg_periastron, arg_periastron_error, t_periastron, t_periastron_error, inclination, inclination_error, pos_ascending_node, pos_ascending_node_error, semi_major_axis, semi_major_axis_error, significance, gof, semi_amplitude_primary, semi_amplitude_secondary, center_of_mass_velocity FROM gaiadr4.nss_two_body_orbit WHERE source_id = 5286334086804980608",
+  "SELECT solution_type, semi_amplitude_primary_error, semi_amplitude_secondary_error, center_of_mass_velocity_error, rv_n_good_obs_primary, rv_n_good_obs_secondary, flags FROM gaiadr4.nss_two_body_orbit WHERE source_id = 5286334086804980608",
+  "SELECT source_id, parallax, parallax_error, ruwe, phot_g_mean_mag, bp_rp, non_single_star FROM gaiadr3.gaia_source WHERE source_id = 5286334086804980608",
+  "SELECT nss_solution_type, period FROM gaiadr3.nss_two_body_orbit WHERE source_id = 5286334086804980608  (no rows)",
+  "SELECT source_id, solution_type, period, eccentricity, eccentricity_error, arg_periastron, arg_periastron_error, semi_amplitude_primary, significance, flags FROM gaiadr4.nss_two_body_orbit WHERE source_id IN (the six dr4-ecc-eclipse physical outliers)",
+  "SELECT ... FROM gaiadr4.vari_eclipsing_binary WHERE source_id IN (the six outliers)  (no rows)"
+ ],
+ "tic167692429": {
+  "dr4_orbital": {"solution_type": "Orbital", "parallax_mas": 1.6513710743533547, "parallax_error_mas": 0.010587503,
+   "period_d": 329.09402891313385, "period_error_d": 1.0649667, "eccentricity": 0.5883012744899713,
+   "eccentricity_error": 0.043019578, "arg_periastron_deg": 175.10722678235703, "arg_periastron_error_deg": 5.4810376,
+   "t_periastron_d_from_J2017.5": 8.209677085422868, "t_periastron_error_d": 4.0985327,
+   "inclination_deg": 88.08196523457649, "inclination_error_deg": 1.5120053,
+   "pos_ascending_node_deg": 35.70541039503134, "pos_ascending_node_error_deg": 1.5041031,
+   "semi_major_axis_mas": 0.47428631336378807, "semi_major_axis_error_mas": 0.0117235705,
+   "significance": 40.45579, "gof": 0.8127785, "flags": 0},
+  "dr4_sb2": {"solution_type": "SB2", "period_d": 10.263494362053653, "period_error_d": 0.0012275374,
+   "eccentricity": 0.14806624003208077, "eccentricity_error": 0.020357365,
+   "arg_periastron_deg": 99.55031373047488, "arg_periastron_error_deg": 1.9526,
+   "t_periastron_d_from_J2017.5": 3.7007763146757697, "t_periastron_error_d": 0.046624895,
+   "K1_kms": 65.0459673579234, "K1_error_kms": 1.5278933, "K2_kms": 71.83993648484112, "K2_error_kms": 1.6997104,
+   "gamma_kms": 42.886850982554556, "gamma_error_kms": 0.93192846, "rv_n_good_obs_primary": 17,
+   "rv_n_good_obs_secondary": 17, "significance": 42.572323, "gof": 16.903858, "flags": 0},
+  "dr3": {"parallax_mas": 1.5190339439103995, "parallax_error_mas": 0.019400828, "ruwe": 1.5097219,
+   "phot_g_mean_mag": 10.849081, "bp_rp": 0.6430464, "non_single_star": 0, "nss_two_body_orbit_rows": 0},
+  "borkovits2020_table4": {"source": "Borkovits et al. 2020, MNRAS 493, 5005, arXiv:2002.06902, Table 4 (osculating elements at BJD 2458310.0)",
+   "post_ms": {"P1": 10.26276, "e1": 0.1734, "omega1": 288.35, "i1": 85.731, "P2": 331.50, "P2_err": [0.33, 0.28], "e2": 0.55749, "omega2": 0.89, "i2": 85.68, "tau2_bjd": 2458611.987,
+     "mA": 1.284, "mB": 1.295, "mC": 0.869, "fluxC_tess": 0.0576, "fluxC_swasp": 0.0460, "phot_parallax_mas": 1.81, "phot_parallax_err": [0.05, 0.02], "phot_distance_pc": 552, "log_age": 9.464},
+   "pre_ms": {"P1": 10.26286, "e1": 0.1723, "omega1": 288.47, "i1": 85.796, "P2": 331.45, "P2_err": [0.31, 0.31], "e2": 0.55730, "omega2": 0.79, "i2": 85.50, "tau2_bjd": 2458611.902,
+     "mA": 1.402, "mB": 1.390, "mC": 0.949, "fluxC_tess": 0.0497, "fluxC_swasp": 0.0314, "phot_parallax_mas": 1.74, "phot_parallax_err": [0.02, 0.02], "phot_distance_pc": 574, "log_age": 7.028},
+   "dr2_parallax_mas": [1.41, 0.03],
+   "criterion": "a binary-motion-corrected parallax >~1.80 mas would imply the evolved scenario; <~1.70 mas is expected only for the pre-MS solutions"}
+ },
+ "tic258389327_toi2271": {
+  "dr4_sb1": {"period_d": 26.546164515381548, "eccentricity": 0.5951181313809445, "eccentricity_error": 0.022549069,
+   "arg_periastron_deg": 321.8005046538225, "arg_periastron_error_deg": 2.9482877, "K1_kms": 41.514851786843096,
+   "significance": 38.68292, "flags": 54606145481867264},
+  "dr4_orbital": {"period_d": 26.540194977329705, "eccentricity": 0.6006305963406317, "eccentricity_error": 0.12526813,
+   "arg_periastron_deg": 130.1624969347532, "arg_periastron_error_deg": 12.187122, "significance": 8.814385},
+  "dr4_orbital_alternative": {"period_d": 26.540173464458082, "eccentricity": 0.6008748744392092,
+   "arg_periastron_deg": 130.12167809166374, "significance": 8.806871}
+ }
+}
