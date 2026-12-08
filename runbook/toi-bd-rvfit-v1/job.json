@@ -1,0 +1,14 @@
+{
+ "name": "toi-bd-rvfit-v1",
+ "kind": "compete",
+ "workdir": "E:/MV2-Pursuit/work/20261208T111843Z-astrophysics/compete/toi-bd-rvfit-v1/work",
+ "image": "python:3.12",
+ "setup": ["python fetch_frozen.py 0.1.0 toi2836_rvfit.py dr4_transit_rv.py"],
+ "run": ["python -m unittest -v test_toi_bd_rvfit", "python -u toi_bd_rvfit.py --out-dir /out"],
+ "network": true,
+ "data_urls": [],
+ "data_key": "toi-bd-rvfit",
+ "cpu": 1,
+ "memory_gb": 1,
+ "timeout_minutes": 120
+}
