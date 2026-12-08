@@ -1,0 +1,60 @@
+{
+ "contract": "mv2-compete-result-v1",
+ "name": "dr4-ecc-eclipse-v1",
+ "id": "59ffe87ef3bc",
+ "field": "astrophysics",
+ "run": "20261207T081328Z-astrophysics",
+ "kind": "compete",
+ "status": "ok",
+ "reason": "",
+ "host": "dell",
+ "image": "python:3.12",
+ "started_at": "2026-12-07T13:28:43.050044+00:00",
+ "finished_at": "2026-12-07T14:55:13.952806+00:00",
+ "duration_seconds": 5190,
+ "limits": {
+  "cpu": 1.0,
+  "memory_gb": 1.0,
+  "timeout_minutes": 300.0
+ },
+ "peak_memory_gb": 0.08,
+ "network": {
+  "setup": true,
+  "run": true
+ },
+ "steps": [
+  {
+   "step": "setup-01-pip",
+   "cmd": "pip install --no-cache-dir pyvo astropy numpy requests",
+   "exit": 0,
+   "seconds": 26
+  },
+  {
+   "step": "run-01-python",
+   "cmd": "python -m unittest -v test_dr4_ecc_eclipse",
+   "exit": 0,
+   "seconds": 0
+  },
+  {
+   "step": "run-02-python",
+   "cmd": "python -u dr4_ecc_eclipse.py --out-dir /out",
+   "exit": 0,
+   "seconds": 5011
+  }
+ ],
+ "out_files": [
+  "dr4_ecc_eclipse.json",
+  "matches_gaiadr3.csv",
+  "matches_gaiadr4.csv"
+ ],
+ "out_files_total": 3,
+ "out_skipped": [],
+ "upload_skipped": [],
+ "summary_tail": "[run-02-python stderr] t 0 failed: 400 Client Error: 400 for url: https://gaia.ari.uni-heidelberg.de/tap/sync\n14:47:57 gaiadr3 chunk 1200 sync https://gea.esac.esa.int/tap-server/tap attempt 1 failed: 503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync\n14:48:28 gaiadr3 chunk 1200 sync https://gaia.ari.uni-heidelberg.de/tap attempt 1 failed: 503 Server Error: 503 for url: https://gaia.ari.uni-heidelberg.de/tap/sync\n14:50:29 gaiadr3 chunk 1200 sync https://gea.esac.esa.int/tap-server/tap attempt 2 failed: 503 Server Error: 503 for url: https://gea.esac.esa.int/tap-server/tap/sync\n14:51:00 gaiadr3 chunk 1200 sync https://gaia.ari.uni-heidelberg.de/tap attempt 2 failed: 503 Server Error: 503 for url: https://gaia.ari.uni-heidelberg.de/tap/sync\n14:54:44 gaiadr3 chunk 1200 -> 287 rows\n14:54:46 grades: {\"C1\": {\"n\": 49, \"median_abs_d\": 9.999999999998899e-05, \"verdict\": \"PASS\"}, \"Q1\": {\"n\": 431, \"robust_sd_z\": 0.9942751387797004, \"median_z\": 0.5116423543198038, \"verdict\": \"FAIL\"}, \"Q2\": {\"n\": 301, \"n_gaia_larger\": 234, \"p_one_sided\": 3.814255105579351e-23, \"verdict\": \"PASS\"}, \"Q3\": {\"n\": 188, \"median_abs_z_dr4\": 0.6890586473015519, \"median_abs_z_dr3\": 1.094378715556068, \"verdict\": \"PASS\"}}\n",
+ "paths": {
+  "workdir": "/work (copy of E:\\MV2-Pursuit\\work\\20261207T081328Z-astrophysics\\compete\\dr4-ecc-eclipse-v1\\work)",
+  "out": "/out -> out/",
+  "data": "/data (docker volume mv2c-data-dr4-ecc-eclipse, kept for later jobs)"
+ },
+ "note": ""
+}
