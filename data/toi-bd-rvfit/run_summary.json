@@ -1,0 +1,17 @@
+{
+ "name": "toi-bd-rvfit-v1",
+ "host": "dell",
+ "python": "3.11.9",
+ "started_utc": "2026-12-08T15:11:09Z",
+ "finished_utc": "2026-12-08T15:20:43Z",
+ "exit_codes": {
+  "step1": 0,
+  "step2": 0,
+  "step3": 0
+ },
+ "tests_passed": true,
+ "frozen_sha256": {
+  "toi2836_rvfit.py": "59f608f3e759c40ba5e01642273198ae2b02b239d5350ecbb4b585a27300249f",
+  "dr4_transit_rv.py": "48d93a4fc6827296c6e22b6097e449fd1d926b064edaeb66987363466cbc0357"
+ }
+}

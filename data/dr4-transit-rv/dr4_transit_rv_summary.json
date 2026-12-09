@@ -1,0 +1,946 @@
+{
+ "version": "0.1.0",
+ "time_conventions": "vari_planetary_transit.transit_reference_time and epoch obs_time_rv are both Gaia time, BJD(TCB) - 2455197.5; obs_time_bary_corr_ns (<= ~0.002 d) is not added",
+ "query_candidates": {
+  "server": "https://gaia.ari.uni-heidelberg.de/tap",
+  "mode": "sync",
+  "adql": "SELECT t.source_id, t.transit_reference_time, t.transit_period, t.transit_depth, t.transit_duration, t.num_in_transit, g.ra, g.dec, g.parallax, g.phot_g_mean_mag, g.bp_rp, g.grvs_mag, g.rv_nb_transits, g.radial_velocity, g.radial_velocity_error FROM gaiadr4.vari_planetary_transit AS t JOIN gaiadr4.gaia_source AS g ON g.source_id = t.source_id"
+ },
+ "query_orbits": {
+  "server": "https://gaia.ari.uni-heidelberg.de/tap",
+  "mode": "sync",
+  "adql": "SELECT o.source_id, o.solution_type, o.period, o.semi_amplitude_primary, o.semi_amplitude_primary_error FROM gaiadr4.nss_two_body_orbit AS o JOIN gaiadr4.vari_planetary_transit AS t ON t.source_id = o.source_id"
+ },
+ "epoch_route": "datalink",
+ "n_candidates": 1007,
+ "n_orbit_rows": 100,
+ "predictions": {
+  "T1": "At least 850 of Gaia DR4's transit candidates have at least 8 valid epoch velocities",
+  "T2": "Of candidates whose Gaia pipeline single-lined orbit matches the transit period (ratio 1, 0.1%) with K/sigma_K >= 5, at least 90% are in-phase detections whose fixed-ephemeris K agrees with the pipeline K within 3 sigma (needs >= 5)",
+  "T3": "At least 20 candidates with no period-matched pipeline orbit are in-phase detections of a stellar-mass companion (>= 80 MJup)",
+  "T4": "Among candidates with no period-matched pipeline orbit, the in-phase detection rate at three wrong periods (same transit time) is below 20% of the rate at the transit period",
+  "T5": "Of candidates that are known planets (NASA Exoplanet Archive pscomppars, within 3 arcsec, period within 1%, mass < 13 MJup), at least 90% are not in-phase detections of a companion >= 13 MJup (needs >= 10)",
+  "T6": "At least 1 candidate with no period-matched pipeline orbit is an in-phase detection of a 13-80 MJup companion (novelty graded by hand afterwards)"
+ },
+ "grades": {
+  "T1": {
+   "n_with_8_epochs": 895,
+   "n_candidates": 1007,
+   "n_fetch_failed": 0,
+   "verdict": "PASS"
+  },
+  "T2": {
+   "n": 21,
+   "n_agree": 17,
+   "fraction": 0.8095238095238095,
+   "verdict": "FAIL"
+  },
+  "T3": {
+   "n": 8,
+   "pool": 871,
+   "verdict": "FAIL"
+  },
+  "T4": {
+   "true_rate": 0.009184845005740528,
+   "null_rates": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "null_mean": 0.0,
+   "verdict": "PASS"
+  },
+  "T5": {
+   "n": 62,
+   "fraction_ok": 1.0,
+   "verdict": "PASS"
+  },
+  "T6": {
+   "n": 0,
+   "source_ids": [],
+   "verdict": "FAIL",
+   "novelty": "graded by hand after the job"
+  }
+ },
+ "census": {
+  "status_counts": {
+   "no detection": 863,
+   "in-phase": 25,
+   "too few epochs": 112,
+   "anti-phase": 2,
+   "out-of-phase": 5
+  },
+  "in_phase_class_counts": {
+   "star": 22,
+   "brown-dwarf": 2,
+   "planet-mass": 1
+  },
+  "stellar_companion_excluded_2sigma": 718,
+  "planet_mass_only_2sigma": 270,
+  "in_phase_at_2P_only": 3
+ },
+ "substellar_in_phase": [
+  {
+   "source_id": "5595993948897473280",
+   "ra": 121.4823206994961,
+   "dec": -30.93848205754565,
+   "P": 3.238027393711751,
+   "t0_gaia": 2771.944773386251,
+   "depth_mmag": 7.4475837,
+   "g_mag": 11.815486,
+   "grvs_mag": null,
+   "bp_rp": 0.64955616,
+   "host_mass": 1.24438802,
+   "host_radius": 1.2883322,
+   "giant_flag": false,
+   "epoch_fetch_failed": false,
+   "n_pipeline_orbits": 1,
+   "pipe_ratio": 1.0,
+   "pipe_type": "SB1",
+   "pipe_P": 3.2380373482152165,
+   "pipe_K": 8.605329819489175,
+   "pipe_K_err": 0.69682986,
+   "pipe_K_sig": 12.349255267977716,
+   "fit": {
+    "status": "in-phase",
+    "n": 39,
+    "K": 8.439694887891871,
+    "K_err_scaled": 0.6553286729123637,
+    "b": -0.5105384735811282,
+    "b_sig": -0.7978840016657376,
+    "scale": 1.0,
+    "chi2_red": 0.8914774853219822,
+    "dchi2_scaled": 170.11548658316906,
+    "gamma": 26.296782657356648,
+    "m2_mjup": 73.7284682482573,
+    "m2_lo": 67.8085721670784,
+    "m2_hi": 79.68216850712507,
+    "class": "brown-dwarf",
+    "K_up": 9.7503522337166,
+    "m2_up_mjup": 85.66988790989151,
+    "n_clipped": 0
+   },
+   "fit_2P": {
+    "status": "no detection",
+    "n": 39,
+    "K": -1.295474355825559,
+    "K_err_scaled": 1.464722214430581,
+    "b": -1.0204243376177917,
+    "b_sig": -0.6811785087546408,
+    "scale": 2.3313020142469254,
+    "chi2_red": 5.434969081631771,
+    "dchi2_scaled": 1.2051198484555454,
+    "gamma": 25.86863927828043,
+    "m2_mjup": null,
+    "m2_lo": 0.0,
+    "m2_hi": 1.7974008192751898,
+    "class": null,
+    "K_up": 2.929444428861162,
+    "m2_up_mjup": 31.581947221720903
+   },
+   "null": [
+    "no detection",
+    "no detection",
+    "no detection"
+   ],
+   "T2_agree": true
+  },
+  {
+   "source_id": "4955371367334610048",
+   "ra": 24.354482018766564,
+   "dec": -45.67778226806694,
+   "P": 0.9414511528069366,
+   "t0_gaia": 2653.2767409623625,
+   "depth_mmag": 12.271181,
+   "g_mag": 9.185013,
+   "grvs_mag": null,
+   "bp_rp": 0.6328535,
+   "host_mass": 1.2683980937500001,
+   "host_radius": 1.3196496875,
+   "giant_flag": false,
+   "epoch_fetch_failed": false,
+   "n_pipeline_orbits": 1,
+   "pipe_ratio": 1.0,
+   "pipe_type": "SB1",
+   "pipe_P": 0.9414783416870856,
+   "pipe_K": 1.8085507730507389,
+   "pipe_K_err": 0.18376185,
+   "pipe_K_sig": 9.841818489804814,
+   "fit": {
+    "status": "in-phase",
+    "n": 36,
+    "K": 1.7759928676561785,
+    "K_err_scaled": 0.1491094960604982,
+    "b": 0.03189140502390178,
+    "b_sig": 0.24309502862300397,
+    "scale": 1.117946059983101,
+    "chi2_red": 1.2498033930317392,
+    "dchi2_scaled": 144.7605186611625,
+    "gamma": 3.858793326822796,
+    "m2_mjup": 10.085924484802065,
+    "m2_lo": 9.235212313160162,
+    "m2_hi": 10.937357100935172,
+    "class": "planet-mass",
+    "K_up": 2.074211859777175,
+    "m2_up_mjup": 11.789510847017448,
+    "n_clipped": 0
+   },
+   "fit_2P": {
+    "status": "no detection",
+    "n": 36,
+    "K": -0.2166154577156175,
+    "K_err_scaled": 0.3185053883407069,
+    "b": -0.2676400391501156,
+    "b_sig": -0.8462368059311268,
+    "scale": 2.5570498420975363,
+    "chi2_red": 6.538503894971035,
+    "dchi2_scaled": 0.9780633212862707,
+    "gamma": 3.4615047022766805,
+    "m2_mjup": null,
+    "m2_lo": 0.0,
+    "m2_hi": 0.7256342196292148,
+    "class": null,
+    "K_up": 0.6370107766814138,
+    "m2_up_mjup": 4.545314350676666
+   },
+   "null": [
+    "no detection",
+    "no detection",
+    "no detection"
+   ],
+   "T2_agree": true
+  },
+  {
+   "source_id": "2881784280929695360",
+   "ra": 0.36209247692552143,
+   "dec": 39.38379100300724,
+   "P": 1.2174781158308678,
+   "t0_gaia": 2738.9202431777253,
+   "depth_mmag": 7.23707,
+   "g_mag": 10.605222,
+   "grvs_mag": null,
+   "bp_rp": 0.69610214,
+   "host_mass": 1.17747817375,
+   "host_radius": 1.2010584874999999,
+   "giant_flag": false,
+   "epoch_fetch_failed": false,
+   "n_pipeline_orbits": 1,
+   "pipe_ratio": 1.0,
+   "pipe_type": "SB1",
+   "pipe_P": 1.217534574549976,
+   "pipe_K": 4.876616939906121,
+   "pipe_K_err": 0.568596,
+   "pipe_K_sig": 8.576593820403453,
+   "fit": {
+    "status": "in-phase",
+    "n": 59,
+    "K": 4.468029769932658,
+    "K_err_scaled": 0.48484262808401846,
+    "b": -0.3042606020862625,
+    "b_sig": -0.6823284305533014,
+    "scale": 1.320124912429139,
+    "chi2_red": 1.742729784416042,
+    "dchi2_scaled": 85.84274785713248,
+    "gamma": -13.295155010081357,
+    "m2_mjup": 26.549280372149614,
+    "m2_lo": 23.631769920644434,
+    "m2_hi": 29.47579341572339,
+    "class": "brown-dwarf",
+    "K_up": 5.437715026100695,
+    "m2_up_mjup": 32.41134018404151,
+    "n_clipped": 0
+   },
+   "fit_2P": {
+    "status": "no detection",
+    "n": 59,
+    "K": -0.4750084569638435,
+    "K_err_scaled": 0.8000836021140875,
+    "b": -0.7935348078468261,
+    "b_sig": -1.2062736340812756,
+    "scale": 2.069515111539252,
+    "chi2_red": 4.282892796889322,
+    "dchi2_scaled": 1.7164998324443053,
+    "gamma": -13.765418568984348,
+    "m2_mjup": null,
+    "m2_lo": 0.0,
+    "m2_hi": 2.402489707834443,
+    "class": null,
+    "K_up": 1.600167204228175,
+    "m2_up_mjup": 11.886567631293593
+   },
+   "null": [
+    "no detection",
+    "no detection",
+    "no detection"
+   ],
+   "T2_agree": true
+  }
+ ],
+ "controls": [
+  {
+   "pl_name": "HAT-P-45 b",
+   "source_id": "4270547520706275328",
+   "lit_m2_mjup": 0.892,
+   "status": "no detection",
+   "gaia_m2_mjup": 6.853216658705519,
+   "gaia_m2_up_mjup": 20.07085281834436,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-7 b",
+   "source_id": "2129256395211984000",
+   "lit_m2_mjup": 1.84,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.7435445674161355,
+   "gaia_m2_up_mjup": 4.7915509102258715,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "Kepler-423 b",
+   "source_id": "2128273225659492608",
+   "lit_m2_mjup": 0.595,
+   "status": "too few epochs",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": null,
+   "gradable": false,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-104 b",
+   "source_id": "3868603216762016256",
+   "lit_m2_mjup": 1.272,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.6062466048834528,
+   "gaia_m2_up_mjup": 3.563555317585332,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-12 b",
+   "source_id": "1499514786891168640",
+   "lit_m2_mjup": 0.211,
+   "status": "no detection",
+   "gaia_m2_mjup": 4.521671280908899,
+   "gaia_m2_up_mjup": 9.993710758282083,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-32 b",
+   "source_id": "356348286886230272",
+   "lit_m2_mjup": 0.68,
+   "status": "no detection",
+   "gaia_m2_mjup": 3.5604311851062094,
+   "gaia_m2_up_mjup": 9.915211464990747,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-18 b",
+   "source_id": "4955371367334610048",
+   "lit_m2_mjup": 10.2,
+   "status": "in-phase",
+   "gaia_m2_mjup": 10.085924484802065,
+   "gaia_m2_up_mjup": 11.789510847017448,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-63 b",
+   "source_id": "5574766468155514752",
+   "lit_m2_mjup": 0.37,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 3.4767559824048577,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-96 b",
+   "source_id": "4990044668377961984",
+   "lit_m2_mjup": 0.48,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 6.414103633324839,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "KELT-7 b",
+   "source_id": "181908842994567936",
+   "lit_m2_mjup": 1.39,
+   "status": "no detection",
+   "gaia_m2_mjup": 2.33218408720526,
+   "gaia_m2_up_mjup": 6.97236634408419,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-121 b",
+   "source_id": "5565050255701441664",
+   "lit_m2_mjup": 1.17,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 4.192498405795468,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-65 b",
+   "source_id": "1757302881526250496",
+   "lit_m2_mjup": 0.554,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 18.25733875524969,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "KELT-9 b",
+   "source_id": "2064327278651198336",
+   "lit_m2_mjup": 2.88,
+   "status": "no detection",
+   "gaia_m2_mjup": 3.1109881762948435,
+   "gaia_m2_up_mjup": 9.551586982044693,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-2109 b",
+   "source_id": "4558177980124887936",
+   "lit_m2_mjup": 5.02,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.3270619256344323,
+   "gaia_m2_up_mjup": 7.807668135773734,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "XO-4 b",
+   "source_id": "990291507088739072",
+   "lit_m2_mjup": 1.42,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.49200588244924004,
+   "gaia_m2_up_mjup": 6.701288690587293,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-2992 b",
+   "source_id": "5450366519997969536",
+   "lit_m2_mjup": 3.33,
+   "status": "no detection",
+   "gaia_m2_mjup": 6.238946990529325,
+   "gaia_m2_up_mjup": 13.551517557913135,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-175 b",
+   "source_id": "5401743332678544640",
+   "lit_m2_mjup": 0.99,
+   "status": "no detection",
+   "gaia_m2_mjup": 2.459685350538191,
+   "gaia_m2_up_mjup": 20.086974883002256,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-26 b",
+   "source_id": "5656896924435896832",
+   "lit_m2_mjup": 0.65,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.3584613253834917,
+   "gaia_m2_up_mjup": 11.115054620802669,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "Gaia-1 b",
+   "source_id": "3026325426682637824",
+   "lit_m2_mjup": 1.68,
+   "status": "no detection",
+   "gaia_m2_mjup": 10.35062299106314,
+   "gaia_m2_up_mjup": 28.500898707118466,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "Gaia-2 b",
+   "source_id": "1107980654748582144",
+   "lit_m2_mjup": 0.817,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 2.393706320006083,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-67 b",
+   "source_id": "6144060260072337024",
+   "lit_m2_mjup": 1.45,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 34.80298234905479,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-49 b",
+   "source_id": "1835842749465226368",
+   "lit_m2_mjup": 2.2,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.6599111228832379,
+   "gaia_m2_up_mjup": 4.536071957853873,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-64 b",
+   "source_id": "5632704511826797824",
+   "lit_m2_mjup": 0.96,
+   "status": "no detection",
+   "gaia_m2_mjup": 26.2213545219768,
+   "gaia_m2_up_mjup": 58.379666940698705,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-22 b",
+   "source_id": "846946629987527168",
+   "lit_m2_mjup": 2.47,
+   "status": "no detection",
+   "gaia_m2_mjup": 2.1151188949363515,
+   "gaia_m2_up_mjup": 3.4974599560282944,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-87 b",
+   "source_id": "6077185317188247936",
+   "lit_m2_mjup": 2.18,
+   "status": "no detection",
+   "gaia_m2_mjup": 3.245943858260285,
+   "gaia_m2_up_mjup": 7.446523195150462,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-153 b",
+   "source_id": "2110106372987465216",
+   "lit_m2_mjup": 0.39,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 13.596012730644034,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "KELT-12 b",
+   "source_id": "4608935250790855296",
+   "lit_m2_mjup": 0.95,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.302791786682733,
+   "gaia_m2_up_mjup": 4.144834552671301,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-2046 b",
+   "source_id": "538759464958942208",
+   "lit_m2_mjup": 2.3,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 4.482876938360547,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "NGTS-15 b",
+   "source_id": "4873830691665395584",
+   "lit_m2_mjup": 0.751,
+   "status": "too few epochs",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": null,
+   "gradable": false,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-54 b",
+   "source_id": "3661983850663908608",
+   "lit_m2_mjup": 0.59,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 4.696047012117094,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-24 b",
+   "source_id": "5911182735242698496",
+   "lit_m2_mjup": 2.26,
+   "status": "no detection",
+   "gaia_m2_mjup": 11.400232166366942,
+   "gaia_m2_up_mjup": 22.208286852060752,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-92 b",
+   "source_id": "1424011082893734272",
+   "lit_m2_mjup": 0.805,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 14.130099993780496,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-532 b",
+   "source_id": "3340265717587057536",
+   "lit_m2_mjup": 0.19350064,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 9.703295253505253,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "CoRoT-1 b",
+   "source_id": "3105507886130792448",
+   "lit_m2_mjup": 1.03,
+   "status": "no detection",
+   "gaia_m2_mjup": 6.418217257374168,
+   "gaia_m2_up_mjup": 47.44018977356094,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-91 b",
+   "source_id": "6386751579018596864",
+   "lit_m2_mjup": 1.34,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.6221384867829618,
+   "gaia_m2_up_mjup": 5.348775738133063,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-51 b",
+   "source_id": "5608644895310998272",
+   "lit_m2_mjup": 0.768,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.7640376692469086,
+   "gaia_m2_up_mjup": 9.095631109866599,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-52 b",
+   "source_id": "5631530950664938240",
+   "lit_m2_mjup": 2.24,
+   "status": "no detection",
+   "gaia_m2_mjup": 3.6039455450236497,
+   "gaia_m2_up_mjup": 30.148215275495335,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-42 b",
+   "source_id": "5603100779728361088",
+   "lit_m2_mjup": 1.88,
+   "status": "no detection",
+   "gaia_m2_mjup": 61.691032620172514,
+   "gaia_m2_up_mjup": 121.62328611425805,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "KELT-16 b",
+   "source_id": "1864885215233116032",
+   "lit_m2_mjup": 2.75,
+   "status": "no detection",
+   "gaia_m2_mjup": 5.663091747685595,
+   "gaia_m2_up_mjup": 11.137124351958,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "NGTS-3 A b",
+   "source_id": "2885350546895266432",
+   "lit_m2_mjup": 2.38,
+   "status": "too few epochs",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": null,
+   "gradable": false,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-44 b",
+   "source_id": "2907577758566408960",
+   "lit_m2_mjup": 0.56,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 28.611755658915623,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-65 b",
+   "source_id": "6766134630213144704",
+   "lit_m2_mjup": 0.821,
+   "status": "no detection",
+   "gaia_m2_mjup": 17.00171987467065,
+   "gaia_m2_up_mjup": 32.56136251751645,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-69 b",
+   "source_id": "6445881974332225536",
+   "lit_m2_mjup": 0.577,
+   "status": "no detection",
+   "gaia_m2_mjup": 7.742888132977617,
+   "gaia_m2_up_mjup": 20.24528993175417,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-159 b",
+   "source_id": "4864759888238232320",
+   "lit_m2_mjup": 0.55,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 9.16195022564039,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "Qatar-9 b",
+   "source_id": "1048109222955337600",
+   "lit_m2_mjup": 1.19,
+   "status": "no detection",
+   "gaia_m2_mjup": 4.045552522103479,
+   "gaia_m2_up_mjup": 11.853127628082586,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-150.01",
+   "source_id": "5262709709389254528",
+   "lit_m2_mjup": 2.51,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.5752277843362151,
+   "gaia_m2_up_mjup": 6.545560604418885,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-1107 b",
+   "source_id": "5192364501633274880",
+   "lit_m2_mjup": 3.35,
+   "status": "no detection",
+   "gaia_m2_mjup": 2.879176576081307,
+   "gaia_m2_up_mjup": 6.970170483232256,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-2842 b",
+   "source_id": "3046327742219111808",
+   "lit_m2_mjup": 0.37,
+   "status": "no detection",
+   "gaia_m2_mjup": 14.279442221579966,
+   "gaia_m2_up_mjup": 28.501146765678815,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-3688 A b",
+   "source_id": "454187981188647168",
+   "lit_m2_mjup": 0.98,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.13798219038578444,
+   "gaia_m2_up_mjup": 10.955472139721541,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-2803 A b",
+   "source_id": "2913482170369046656",
+   "lit_m2_mjup": 0.975,
+   "status": "no detection",
+   "gaia_m2_mjup": 6.668672967385982,
+   "gaia_m2_up_mjup": 16.099173817708795,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-155 b",
+   "source_id": "1910906408272899328",
+   "lit_m2_mjup": 0.871,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.6300739344756359,
+   "gaia_m2_up_mjup": 12.063552125886146,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-5592 b",
+   "source_id": "1101653957463314688",
+   "lit_m2_mjup": 0.899,
+   "status": "no detection",
+   "gaia_m2_mjup": 3.7764569476118455,
+   "gaia_m2_up_mjup": 13.729575699636287,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-2886 b",
+   "source_id": "3046930579529070464",
+   "lit_m2_mjup": 1.4,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 9.322617398003405,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-6564 b",
+   "source_id": "6064308867810722560",
+   "lit_m2_mjup": 0.699,
+   "status": "no detection",
+   "gaia_m2_mjup": 2.6145152457356042,
+   "gaia_m2_up_mjup": 6.255517479733355,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-24 b",
+   "source_id": "3167323052618369408",
+   "lit_m2_mjup": 0.75,
+   "status": "no detection",
+   "gaia_m2_mjup": 0.6280400576024996,
+   "gaia_m2_up_mjup": 9.663642661925987,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-4329 b",
+   "source_id": "2224458777730383616",
+   "lit_m2_mjup": 0.45,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.6068298257669884,
+   "gaia_m2_up_mjup": 9.283224752935267,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-59 b",
+   "source_id": "2241743203599727744",
+   "lit_m2_mjup": 1.54,
+   "status": "no detection",
+   "gaia_m2_mjup": 3.5364732889246433,
+   "gaia_m2_up_mjup": 8.837397364531688,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "HAT-P-55 b",
+   "source_id": "4593808272896243328",
+   "lit_m2_mjup": 0.596,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 17.580930926651085,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-114 b",
+   "source_id": "2726339892542980864",
+   "lit_m2_mjup": 1.769,
+   "status": "no detection",
+   "gaia_m2_mjup": 2.8451275648086214,
+   "gaia_m2_up_mjup": 11.10714416986255,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "Kepler-41 b",
+   "source_id": "2080061942886335744",
+   "lit_m2_mjup": 0.56,
+   "status": "too few epochs",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": null,
+   "gradable": false,
+   "false_call": false
+  },
+  {
+   "pl_name": "HATS-35 b",
+   "source_id": "6441034841743467776",
+   "lit_m2_mjup": 1.222,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.5967489051367003,
+   "gaia_m2_up_mjup": 10.90422739242424,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-4379 b",
+   "source_id": "6027376203516634112",
+   "lit_m2_mjup": 1.113,
+   "status": "no detection",
+   "gaia_m2_mjup": 11.542873619745398,
+   "gaia_m2_up_mjup": 32.05991943337112,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-102 b",
+   "source_id": "2736318583335936128",
+   "lit_m2_mjup": 0.622,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 10.112888116089572,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-4794 b",
+   "source_id": "3034394776886475520",
+   "lit_m2_mjup": 0.97,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 18.18033692974972,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "TOI-3912 b",
+   "source_id": "1255520718461480960",
+   "lit_m2_mjup": 0.406,
+   "status": "no detection",
+   "gaia_m2_mjup": 1.4795117772688104,
+   "gaia_m2_up_mjup": 7.512191035056131,
+   "gradable": true,
+   "false_call": false
+  },
+  {
+   "pl_name": "WASP-48 b",
+   "source_id": "2141754578242371584",
+   "lit_m2_mjup": 0.8,
+   "status": "no detection",
+   "gaia_m2_mjup": null,
+   "gaia_m2_up_mjup": 6.000963025244882,
+   "gradable": true,
+   "false_call": false
+  }
+ ],
+ "log": [
+  "https://gaia.ari.uni-heidelberg.de/tap sync ok rows=1007",
+  "https://gaia.ari.uni-heidelberg.de/tap sync ok rows=100",
+  "bulk epoch table not used: HTTP Error 400: 400"
+ ]
+}

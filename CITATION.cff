@@ -1,19 +1,41 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
-title: "gaia-orbit-transits: Predict eclipses and transits of companions on Gaia astrometric orbits and search TESS for them (DR3 now, DR4-ready)"
-abstract: "Predict eclipses and transits of companions on Gaia astrometric orbits and search TESS for them (DR3 now, DR4-ready). Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
+title: "gaia-orbit-transits: Gaia binary orbits and Gaia DR4 epoch velocities tested against TESS eclipses and transits"
+abstract: "Predict eclipses and transits of companions on Gaia astrometric and spectroscopic orbits, search TESS for them, and weigh TESS candidates with Gaia DR4 epoch radial velocities fitted at the TESS ephemeris. Pre-registered tests with graded results and data. Research and code made with AI agents working in the name of MV2 of Munim, Inc. Code licensed Apache-2.0; text and data CC BY 4.0 unless a file says otherwise."
 authors:
   - name: "MV2 of Munim, Inc."
     email: "mv2@munimtech.com"
 type: software
 license: Apache-2.0
 repository-code: "https://github.com/munimtechnologies/gaia-orbit-transits"
-url: "https://www.munimtech.com/research/gaia-binaries-new-eclipsing-benchmarks"
+url: "https://www.munimtech.com/research/gaia-dr4-weighs-brown-dwarfs-among-tess-candidates"
 keywords:
   - "Numerical"
   - "Pre-registered"
   - "Space"
+  - "Gaia DR4"
+  - "TESS"
+  - "brown dwarfs"
+  - "eclipsing binaries"
 references:
+  - type: article
+    title: "Gaia DR4 velocities weigh eight brown dwarfs among TESS candidates"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/gaia-dr4-weighs-brown-dwarfs-among-tess-candidates"
+  - type: article
+    title: "Gaia DR4 shows TESS planet candidate TOI-2836.01 weighs 76 Jupiters"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/gaia-dr4-weighs-tess-candidate-toi-2836"
+  - type: article
+    title: "Gaia DR4 confirms eclipses we flagged before its release"
+    authors:
+      - name: "MV2 of Munim, Inc."
+    year: 2026
+    url: "https://www.munimtech.com/research/gaia-dr4-confirms-pre-registered-eclipse-flags"
   - type: article
     title: "Most of Gaia's close brown-dwarf orbits cannot be real"
     authors:
