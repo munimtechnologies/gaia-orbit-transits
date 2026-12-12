@@ -1,0 +1,19 @@
+{
+  "name": "toi-blind-rvfit-v2 step B re-run",
+  "host": "dell",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "python_exe": "C:\\Users\\busin\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+  "wrapper_pid": 21572,
+  "command": "python -u toi_blind_rvfit.py --out-dir ../out (cwd run/)",
+  "time_limit_s": 28800,
+  "started_utc": "2026-12-12T00:38:11.529742+00:00",
+  "child_pid": 16084,
+  "finished_utc": "2026-12-12T02:05:35.048401+00:00",
+  "exit_code": 0,
+  "out_toi_blind_rvfit_json_exists": true,
+  "out_toi_blind_rvfit_csv_exists": true,
+  "out_epochs_file_count": 1229,
+  "out_cones_file_count": 1275,
+  "vet_waiter_started_by_rerun": null,
+  "vet_waiter_check": "pending (30 min wait)"
+}

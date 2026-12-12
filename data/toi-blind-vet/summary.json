@@ -1,0 +1,23 @@
+{
+  "name": "toi-blind-vet-v1",
+  "host": "dell",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "amendment_public_utc": "2026-12-11T23:47:12.850849+00:00",
+  "v2_json_seen_utc": "2026-12-12T02:20:33.309607+00:00",
+  "started_utc": "2026-12-12T02:25:34.756248+00:00",
+  "finished_utc": "2026-12-12T02:25:40.402318+00:00",
+  "exit_codes": {
+    "stepA": 0,
+    "stepB": 0,
+    "stepC": 0
+  },
+  "tests_passed": true,
+  "github_sha_match": true,
+  "sha256": {
+    "dr4_transit_rv.py": "48d93a4fc6827296c6e22b6097e449fd1d926b064edaeb66987363466cbc0357",
+    "test_vet_d1.py": "cb4da3d9d3911896fc7118af895c0881889690aa1dfc34c1a6cf07c96accce21",
+    "toi2836_rvfit.py": "59f608f3e759c40ba5e01642273198ae2b02b239d5350ecbb4b585a27300249f",
+    "toi_bd_rvfit.py": "a24d4a1dfb37c18ca24631ad2d9076e19a220879b3c01ea53e7c53aa316e8d29",
+    "vet_d1.py": "0a677472abb05d04bba687e00cc512e7eed5552c7bf4cbef4fde8edcb996f380"
+  }
+}

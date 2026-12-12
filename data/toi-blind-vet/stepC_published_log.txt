@@ -1,0 +1,13 @@
+6218.01 PC m2=61.707814921109915 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+6285.01 PC m2=70.06296981675493 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+2533.01 PC m2=74.36163362632752 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+1818.01 PC m2=52.95721303276774 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+852.01 PC m2=48.209156905675066 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+2521.01 APC m2=66.01202072701653 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+299.01 PC m2=51.023083457794634 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+2817.01 PC m2=70.89809407833367 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+4775.01 PC m2=36.32833511055129 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+6974.01 PC m2=60.595380563368764 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+138.01 APC m2=13.0775689732 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+2836.01 PC m2=76.54687619320384 V1=pass V2=pass V3=pass V4=not testable V5=not testable vetted=False
+{"n_vetted_rows": 12, "grades": {"VC": {"calibration": [], "vetted": [], "n": 0, "verdict": "not gradable"}, "VD": {"open": ["6218.01", "6285.01", "2533.01", "1818.01", "852.01", "2521.01", "299.01", "2817.01", "4775.01", "6974.01", "138.01", "2836.01"], "open_vetted": [], "open_vetted_rv_only": ["6218.01", "6285.01", "2533.01", "1818.01", "852.01", "2521.01", "299.01", "2817.01", "4775.01", "6974.01", "138.01", "2836.01"], "open_vetted_and_robust": [], "verdict": "none"}}}
