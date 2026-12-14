@@ -1,0 +1,106 @@
+sample 2373 (TOI 1993, KOI 158, K2 222); TOI rows 3521, in first-search box 1435, period-matched excluded 93
+cone batches 10 done (10 ok) of 119
+cone batches 20 done (20 ok) of 119
+cone batches 30 done (30 ok) of 119
+cone batches 40 done (40 ok) of 119
+cone batches 50 done (50 ok) of 119
+cone batches 60 done (60 ok) of 119
+cone batches 70 done (70 ok) of 119
+cone batches 80 done (80 ok) of 119
+cone batches 90 done (90 ok) of 119
+cone batches 100 done (100 ok) of 119
+cone batches 110 done (110 ok) of 119
+cones: 119 batches tried, 119 ok, 10 min
+TOI-6841.01 PC verified K=9.82 m2=113.8 null=['not verified', 'not verified', 'not verified']
+TOI-2391.01 PC verified K=22.18 m2=479.5 null=['not verified', 'not verified', 'not verified']
+done 50/2373 in 23 min
+TOI-305.01 PC verified K=5.29 m2=60.5 null=['not verified', 'not verified', 'not verified']
+TOI-4196.01 PC verified K=17.36 m2=141.3 null=['not verified', 'not verified', 'not verified']
+done 100/2373 in 35 min
+TOI-3620.01 PC verified K=19.93 m2=185.8 null=['not verified', 'not verified', 'not verified']
+TOI-6852.01 PC verified K=5.65 m2=59.7 null=['not verified', 'not verified', 'not verified']
+done 150/2373 in 48 min
+done 200/2373 in 59 min
+TOI-2686.01 PC verified K=39.31 m2=405.3 null=['not verified', 'not verified', 'not verified']
+TOI-4673.01 PC verified K=29.16 m2=272.8 null=['not verified', 'not verified', 'not verified']
+done 250/2373 in 68 min
+done 300/2373 in 78 min
+TOI-4684.01 PC verified K=36.63 m2=529.7 null=['not verified', 'not verified', 'not verified']
+TOI-7891.01 PC verified K=5.22 m2=70.9 null=['not verified', 'not verified', 'not verified']
+done 350/2373 in 88 min
+TOI-3700.01 PC verified K=10.04 m2=94.9 null=['not verified', 'not verified', 'not verified']
+TOI-2704.01 PC verified K=12.97 m2=127.2 null=['not verified', 'not verified', 'not verified']
+done 400/2373 in 98 min
+TOI-4709.01 APC verified K=25.23 m2=265.7 null=['not verified', 'not verified', 'not verified']
+TOI-5370.01 PC verified K=14.93 m2=143.4 null=['not verified', 'not verified', 'not verified']
+done 450/2373 in 107 min
+TOI-4780.01 PC verified K=10.48 m2=107.1 null=['not verified', 'not verified', 'not verified']
+done 500/2373 in 116 min
+TOI-6394.01 PC verified K=9.02 m2=115.2 null=['not verified', 'not verified', 'not verified']
+done 550/2373 in 125 min
+TOI-5465.01 APC verified K=41.13 m2=417.0 null=['not verified', 'not verified', 'not verified']
+TOI-2859.01 PC verified K=24.05 m2=258.3 null=['not verified', 'not verified', 'not verified']
+TOI-6916.01 PC verified K=16.91 m2=163.2 null=['not verified', 'not verified', 'not verified']
+TOI-3815.01 PC verified K=17.03 m2=161.7 null=['not verified', 'not verified', 'not verified']
+done 600/2373 in 132 min
+TOI-6930.01 PC verified K=17.99 m2=212.8 null=['not verified', 'not verified', 'not verified']
+TOI-6389.01 PC verified K=21.85 m2=345.1 null=['not verified', 'not verified', 'not verified']
+done 650/2373 in 140 min
+TOI-5478.01 APC verified K=8.45 m2=88.7 null=['not verified', 'not verified', 'not verified']
+TOI-6475.01 PC verified K=5.97 m2=116.2 null=['not verified', 'not verified', 'not verified']
+done 700/2373 in 148 min
+TOI-6413.01 PC verified K=42.37 m2=619.3 null=['not verified', 'not verified', 'not verified']
+TOI-3400.01 PC verified K=16.03 m2=158.2 null=['not verified', 'not verified', 'not verified']
+done 750/2373 in 154 min
+TOI-572.01 APC verified K=16.47 m2=100.8 null=['not verified', 'not verified', 'not verified']
+done 800/2373 in 162 min
+TOI-577.01 APC verified K=17.94 m2=156.0 null=['not verified', 'not verified', 'not verified']
+TOI-7731.01 PC verified K=18.71 m2=149.6 null=['not verified', 'not verified', 'not verified']
+done 900/2373 in 179 min
+TOI-3826.01 APC verified K=14.80 m2=132.0 null=['not verified', 'not verified', 'not verified']
+done 950/2373 in 187 min
+TOI-3179.01 PC verified K=25.88 m2=245.6 null=['not verified', 'not verified', 'not verified']
+TOI-3426.01 PC verified K=18.47 m2=189.8 null=['not verified', 'not verified', 'not verified']
+done 1000/2373 in 195 min
+done 1050/2373 in 203 min
+done 1100/2373 in 209 min
+done 1150/2373 in 214 min
+done 1200/2373 in 225 min
+TOI-4949.01 PC verified K=22.08 m2=186.9 null=['not verified', 'not verified', 'not verified']
+TOI-6604.01 PC verified K=13.92 m2=137.7 null=['not verified', 'not verified', 'not verified']
+TOI-5649.01 PC verified K=13.14 m2=117.2 null=['not verified', 'not verified', 'not verified']
+done 1250/2373 in 230 min
+TOI-7135.01 PC verified K=42.08 m2=647.5 null=['not verified', 'not verified', 'not verified']
+done 1300/2373 in 241 min
+TOI-5015.01 PC verified K=19.56 m2=161.9 null=['not verified', 'not verified', 'not verified']
+TOI-3469.01 PC verified K=24.23 m2=234.6 null=['not verified', 'not verified', 'not verified']
+done 1350/2373 in 247 min
+TOI-6769.01 PC verified K=16.08 m2=150.4 null=['not verified', 'not verified', 'not verified']
+TOI-4381.01 PC verified K=23.64 m2=138.6 null=['not verified', 'not verified', 'not verified']
+done 1400/2373 in 254 min
+TOI-7835.01 PC verified K=18.74 m2=168.3 null=['not verified', 'not verified', 'not verified']
+TOI-5028.01 PC verified K=16.41 m2=141.5 null=['not verified', 'not verified', 'not verified']
+TOI-7846.01 PC verified K=71.27 m2=833.2 null=['not verified', 'not verified', 'not verified']
+done 1450/2373 in 262 min
+TOI-2251.01 PC verified K=12.42 m2=155.6 null=['not verified', 'not verified', 'not verified']
+TOI-7864.01 PC verified K=8.25 m2=94.4 null=['not verified', 'not verified', 'not verified']
+done 1500/2373 in 268 min
+done 1550/2373 in 275 min
+TOI-5827.01 PC verified K=11.08 m2=102.8 null=['not verified', 'not verified', 'not verified']
+TOI-3276.01 PC verified K=9.41 m2=83.4 null=['not verified', 'not verified', 'not verified']
+done 1600/2373 in 281 min
+TOI-7227.01 PC verified K=15.87 m2=135.8 null=['not verified', 'not verified', 'not verified']
+done 1650/2373 in 288 min
+TOI-3598.01 PC verified K=31.55 m2=317.0 null=['not verified', 'not verified', 'not verified']
+done 1700/2373 in 295 min
+TOI-5946.01 PC verified K=5.96 m2=69.3 null=['not verified', 'not verified', 'not verified']
+TOI-5878.01 PC verified K=17.29 m2=129.8 null=['not verified', 'not verified', 'not verified']
+done 1750/2373 in 302 min
+TOI-5871.01 PC verified K=36.99 m2=262.5 null=['not verified', 'not verified', 'not verified']
+done 1800/2373 in 310 min
+TOI-3529.01 PC verified K=11.33 m2=80.4 null=['not verified', 'not verified', 'not verified']
+done 1850/2373 in 316 min
+done 1900/2373 in 324 min
+done 1950/2373 in 334 min
+TOI-6829.01 PC verified K=7.71 m2=117.2 null=['not verified', 'not verified', 'not verified']
+done 2000/2373 in 340 min
