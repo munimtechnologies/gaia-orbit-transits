@@ -1,0 +1,19 @@
+TOI rows 8183, kept 7980 (FA or missing removed)
+cone batches 25 (25 ok) of 399, 2 min
+cone batches 50 (50 ok) of 399, 3 min
+cone batches 75 (75 ok) of 399, 4 min
+cone batches 100 (100 ok) of 399, 7 min
+cone batches 125 (125 ok) of 399, 9 min
+cone batches 150 (150 ok) of 399, 11 min
+cone batches 175 (175 ok) of 399, 12 min
+cone batches 200 (200 ok) of 399, 15 min
+cone batches 225 (225 ok) of 399, 16 min
+cone batches 250 (250 ok) of 399, 18 min
+cone batches 275 (275 ok) of 399, 19 min
+cone batches 300 (300 ok) of 399, 21 min
+cone batches 325 (325 ok) of 399, 22 min
+cone batches 350 (350 ok) of 399, 24 min
+cone batches 375 (375 ok) of 399, 25 min
+cones done: 399 batches, 399 ok; stars matched 7958
+nss: stars with any orbit 968, failed batches 0
+{"M1": {"real": 97, "null_per_factor": [2, 0, 1], "null_mean": 1.0, "verdict": "PASS"}, "G1": {"n": 97, "edge_on": 88, "fraction": 0.9072164948453608, "binom_p": 1.71335450697777e-55, "p0": 0.17704261905506394, "verdict": "PASS"}, "G2": {"n": 3, "edge_on": 1, "fraction": 0.3333333333333333, "binom_p": 0.44264482988126796, "verdict": "not gradable"}, "E_by_disposition": {"APC": {"n": 26, "edge_on": 23}, "CP": {"n": 1, "edge_on": 1}, "FP": {"n": 35, "edge_on": 32}, "PC": {"n": 35, "edge_on": 32}}, "E_open_m2_13_120": 2}
