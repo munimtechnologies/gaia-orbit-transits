@@ -1,0 +1,18 @@
+test_grade_fail_and_not_gradable (test_transit_astro_amp.TestAmplitude.test_grade_fail_and_not_gradable) ... ok
+test_grade_pass (test_transit_astro_amp.TestAmplitude.test_grade_pass) ... ok
+test_grade_scale_fail (test_transit_astro_amp.TestAmplitude.test_grade_scale_fail) ... ok
+test_k_ast0_missing (test_transit_astro_amp.TestAmplitude.test_k_ast0_missing) ... ok
+test_k_ast0_scaling (test_transit_astro_amp.TestAmplitude.test_k_ast0_scaling) ... ok
+test_k_ast0_toi6852 (test_transit_astro_amp.TestAmplitude.test_k_ast0_toi6852) ... ok
+test_k_ast_e (test_transit_astro_amp.TestAmplitude.test_k_ast_e) ... ok
+test_mann_whitney (test_transit_astro_amp.TestAmplitude.test_mann_whitney) ... ok
+test_median (test_transit_astro_amp.TestAmplitude.test_median) ... ok
+test_phase_err (test_transit_astro_amp.TestAmplitude.test_phase_err) ... ok
+test_ranks_ties (test_transit_astro_amp.TestAmplitude.test_ranks_ties) ... ok
+test_select_rows (test_transit_astro_amp.TestAmplitude.test_select_rows) ... ok
+test_spearman (test_transit_astro_amp.TestAmplitude.test_spearman) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.063s
+
+OK

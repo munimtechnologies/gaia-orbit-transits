@@ -1,0 +1,94 @@
+sample 88 (astro_only 53, astro_spectro 35)
+TOI-156.01 Orbital sig=13.261892 K_ast0=23.60 K_rv=-21.30 +/- 1.25 not verified
+TOI-334.01 OrbitalAlternative sig=3.38009 K_ast0=16.54 K_rv=-9.21 +/- 2.17 not verified
+TOI-459.01 OrbitalAlternative sig=3.8458166 K_ast0=74.90 K_rv=52.11 +/- 0.32 verified
+TOI-583.01 OrbitalAlternative sig=6.735584 K_ast0=72.24 K_rv=48.13 +/- 0.66 verified
+TOI-646.01 OrbitalAlternative sig=3.9939468 K_ast0=22.70 K_rv=18.24 +/- 0.38 not verified
+TOI-665.01 AstroSpectroSB1 sig=18.67444 K_ast0=11.54 K_rv=11.27 +/- 0.49 verified
+TOI-694.01 AstroSpectroSB1 sig=8.803724 K_ast0=4.76 K_rv=0.07 +/- 0.87 not verified
+TOI-701.01 AstroSpectroSB1 sig=7.954269 K_ast0=11.20 K_rv=-10.41 +/- 0.33 not verified
+TOI-793.01 AstroSpectroSB1 sig=18.207087 K_ast0=7.52 K_rv=-6.42 +/- 0.94 not verified
+TOI-846.01 AstroSpectroSB1 sig=11.034306 K_ast0=28.12 K_rv=-19.48 +/- 1.26 not verified
+TOI-933.01 AstroSpectroSB1 sig=30.898539 K_ast0=12.94 K_rv=-11.32 +/- 1.17 not verified
+TOI-948.01 AstroSpectroSB1 sig=14.457349 K_ast0=29.43 K_rv=-20.29 +/- 1.39 not verified
+TOI-1018.01 OrbitalAlternative sig=4.8578167 K_ast0=37.31 K_rv=33.76 +/- 0.50 verified
+TOI-1059.01 OrbitalAlternative sig=15.422034 K_ast0=21.10 K_rv=21.25 +/- 0.40 verified
+TOI-1111.01 AstroSpectroSB1 sig=18.862377 K_ast0=43.47 K_rv=39.39 +/- 1.76 not verified
+TOI-1134.01 AstroSpectroSB1 sig=11.845375 K_ast0=9.10 K_rv=8.77 +/- 0.17 verified
+TOI-1141.01 AstroSpectroSB1 sig=40.24394 K_ast0=25.77 K_rv=23.85 +/- 1.60 not verified
+TOI-1153.01 OrbitalAlternative sig=16.84631 K_ast0=40.91 K_rv=44.50 +/- 0.13 not verified
+TOI-1213.01 AstroSpectroSB1 sig=10.672887 K_ast0=6.36 K_rv=5.26 +/- 0.67 not verified
+TOI-1220.01 AstroSpectroSB1 sig=31.067122 K_ast0=21.19 K_rv=12.11 +/- 2.80 not verified
+done 20/88
+TOI-1270.01 AstroSpectroSB1 sig=10.942161 K_ast0=9.86 K_rv=-10.89 +/- 0.68 not verified
+TOI-1341.01 OrbitalAlternative sig=4.122728 K_ast0=54.80 K_rv=37.27 +/- 0.18 verified
+TOI-1764.01 OrbitalAlternative sig=15.371268 K_ast0=13.28 K_rv=-9.96 +/- 3.27 not verified
+TOI-1897.01 Orbital sig=41.52721 K_ast0=12.51 K_rv=10.54 +/- 0.51 not verified
+TOI-1974.01 OrbitalAlternative sig=10.695748 K_ast0=42.95 K_rv=41.34 +/- 0.50 verified
+TOI-2119.01 OrbitalAlternative sig=11.364335 K_ast0=11.54 K_rv=7.26 +/- 0.44 not verified
+TOI-2137.01 AstroSpectroSB1 sig=8.868869 K_ast0=12.91 K_rv=10.46 +/- 0.57 not verified
+TOI-2167.01 AstroSpectroSB1 sig=28.873228 K_ast0=25.70 K_rv=19.66 +/- 2.54 not verified
+TOI-2271.01 Orbital sig=8.814385 K_ast0=29.92 K_rv=-29.67 +/- 4.94 not verified
+TOI-2272.01 AstroSpectroSB1 sig=31.54182 K_ast0=26.84 K_rv=-21.35 +/- 2.91 not verified
+TOI-2413.01 OrbitalAlternative sig=1.6593362 K_ast0=25.74 K_rv=-21.43 +/- 0.69 not verified
+TOI-2442.01 OrbitalAlternative sig=12.580974 K_ast0=22.36 K_rv=-20.71 +/- 0.86 not verified
+TOI-2544.01 AstroSpectroSB1 sig=14.566762 K_ast0=31.25 K_rv=29.24 +/- 0.50 not verified
+TOI-2596.01 Orbital sig=7.8974566 K_ast0=20.71 K_rv=-18.45 +/- 1.00 not verified
+TOI-2598.01 OrbitalAlternative sig=11.097448 K_ast0=39.88 K_rv=52.05 +/- 0.89 verified
+TOI-2605.01 AstroSpectroSB1 sig=63.420883 K_ast0=13.89 K_rv=-14.02 +/- 1.18 not verified
+TOI-2664.01 OrbitalAlternative sig=4.74021 K_ast0=79.02 K_rv=46.63 +/- 0.21 verified
+TOI-2739.01 OrbitalAlternative sig=6.7548127 K_ast0=34.77 K_rv=39.06 +/- 1.12 verified
+TOI-2984.01 OrbitalAlternative sig=9.058863 K_ast0=33.77 K_rv=-32.58 +/- 5.39 not verified
+TOI-3006.01 OrbitalAlternative sig=6.1663175 K_ast0=37.37 K_rv=50.07 +/- 1.40 verified
+done 40/88
+TOI-3155.01 OrbitalAlternative sig=0.67946106 K_ast0=20.96 K_rv=11.75 +/- 0.81 verified
+TOI-3260.01 AstroSpectroSB1 sig=5.42258 K_ast0=25.20 K_rv=-23.03 +/- 4.38 not verified
+TOI-3487.01 OrbitalAlternative sig=24.533796 K_ast0=24.59 K_rv=20.13 +/- 2.17 not verified
+TOI-3790.01 OrbitalAlternative sig=11.096747 K_ast0=23.08 K_rv=-21.50 +/- 0.95 not verified
+TOI-3796.01 AstroSpectroSB1 sig=15.9726305 K_ast0=19.48 K_rv=-14.67 +/- 1.25 not verified
+TOI-3904.01 AstroSpectroSB1 sig=10.686087 K_ast0=37.76 K_rv=36.44 +/- 0.54 verified
+TOI-4168.01 AstroSpectroSB1 sig=28.602411 K_ast0=23.89 K_rv=-21.77 +/- 1.93 not verified
+TOI-4240.01 OrbitalAlternative sig=4.519747 K_ast0=73.53 K_rv=42.63 +/- 1.32 not verified
+TOI-4338.01 OrbitalAlternative sig=16.81082 K_ast0=29.88 K_rv=28.66 +/- 0.42 verified
+TOI-4404.01 AstroSpectroSB2 sig=9.92921 K_ast0=8.21 K_rv=3.24 +/- 1.73 not verified
+TOI-4695.01 Orbital sig=14.270918 K_ast0=16.04 K_rv=8.38 +/- 2.00 not verified
+TOI-4807.01 Orbital sig=22.94518 K_ast0=26.51 K_rv=-13.03 +/- 2.10 not verified
+TOI-5003.01 OrbitalAlternative sig=6.141189 K_ast0=61.66 K_rv=46.19 +/- 1.20 verified
+TOI-5156.01 Orbital sig=18.550465 K_ast0=14.32 K_rv=-13.69 +/- 0.77 not verified
+TOI-5197.01 Orbital sig=17.188873 K_ast0=25.33 K_rv=-16.92 +/- 1.61 not verified
+TOI-5200.01 AstroSpectroSB1 sig=13.115172 K_ast0=25.17 K_rv=-29.63 +/- 0.82 not verified
+TOI-5225.01 OrbitalAlternative sig=1.6892322 K_ast0=33.31 K_rv=-22.99 +/- 2.55 not verified
+TOI-5372.01 Orbital sig=5.501393 K_ast0=44.65 K_rv=-41.63 +/- 1.02 not verified
+TOI-5379.01 AstroSpectroSB1 sig=9.560668 K_ast0=29.99 K_rv=-28.56 +/- 1.61 not verified
+TOI-5394.01 Orbital sig=34.914425 K_ast0=25.15 K_rv=-23.36 +/- 1.59 not verified
+done 60/88
+TOI-5496.01 OrbitalAlternative sig=6.6418123 K_ast0=12.54 K_rv=-9.20 +/- 0.73 not verified
+TOI-5521.01 AstroSpectroSB1 sig=15.783938 K_ast0=27.60 K_rv=-16.28 +/- 2.24 not verified
+TOI-5575.01 Orbital sig=16.647404 K_ast0=9.81 K_rv=- +/- - too few epochs
+TOI-5627.01 OrbitalAlternative sig=3.140159 K_ast0=15.39 K_rv=11.88 +/- 0.84 verified
+TOI-5643.01 OrbitalAlternative sig=0.90838265 K_ast0=26.20 K_rv=-11.26 +/- 3.15 not verified
+TOI-5677.01 OrbitalAlternative sig=3.672749 K_ast0=34.17 K_rv=31.96 +/- 0.23 not verified
+TOI-5757.01 Orbital sig=17.13905 K_ast0=22.80 K_rv=24.16 +/- 1.95 not verified
+TOI-5761.01 Orbital sig=55.692333 K_ast0=35.07 K_rv=-35.87 +/- 0.38 not verified
+TOI-5850.01 OrbitalAlternative sig=18.529436 K_ast0=34.04 K_rv=34.83 +/- 1.78 not verified
+TOI-5906.01 AstroSpectroSB1 sig=35.456676 K_ast0=26.53 K_rv=-14.74 +/- 2.29 not verified
+TOI-5954.01 AstroSpectroSB1 sig=11.175686 K_ast0=44.82 K_rv=-43.11 +/- 4.31 not verified
+TOI-6160.01 AstroSpectroSB1 sig=24.99465 K_ast0=19.05 K_rv=12.89 +/- 1.94 not verified
+TOI-6216.01 Orbital sig=6.5819836 K_ast0=6.41 K_rv=5.28 +/- 1.57 not verified
+TOI-6225.01 OrbitalAlternative sig=22.375053 K_ast0=55.27 K_rv=-43.66 +/- 10.67 not verified
+TOI-6405.01 OrbitalAlternative sig=12.581889 K_ast0=35.76 K_rv=32.85 +/- 8.14 not verified
+TOI-6470.01 AstroSpectroSB1 sig=15.231109 K_ast0=35.18 K_rv=-30.55 +/- 1.37 not verified
+TOI-6493.01 OrbitalAlternative sig=16.921415 K_ast0=74.66 K_rv=-72.48 +/- 3.50 not verified
+TOI-6614.01 Orbital sig=7.6881466 K_ast0=26.24 K_rv=15.30 +/- 2.02 not verified
+TOI-6806.01 Orbital sig=19.118069 K_ast0=10.80 K_rv=10.69 +/- 0.53 not verified
+TOI-6852.01 Orbital sig=6.755899 K_ast0=8.99 K_rv=5.65 +/- 1.13 verified
+done 80/88
+TOI-6936.01 Orbital sig=27.553932 K_ast0=70.64 K_rv=-72.91 +/- 1.60 not verified
+TOI-7090.01 AstroSpectroSB1 sig=25.902952 K_ast0=22.65 K_rv=-16.62 +/- 1.68 not verified
+TOI-7689.01 OrbitalAlternative sig=7.200514 K_ast0=127.77 K_rv=-125.87 +/- 7.71 not verified
+TOI-7706.01 AstroSpectroSB1 sig=15.079741 K_ast0=25.83 K_rv=-18.21 +/- 1.53 not verified
+TOI-7723.01 OrbitalAlternative sig=15.656081 K_ast0=62.79 K_rv=-58.37 +/- 17.51 not verified
+TOI-7749.01 AstroSpectroSB1 sig=11.466369 K_ast0=14.53 K_rv=13.74 +/- 0.87 verified
+TOI-7761.01 AstroSpectroSB1 sig=26.136541 K_ast0=28.16 K_rv=25.49 +/- 2.14 verified
+TOI-7863.01 AstroSpectroSB1 sig=6.516285 K_ast0=23.44 K_rv=-12.09 +/- 1.05 not verified
+{"A1": {"n": 52, "seen": 29, "fraction": 0.5576923076923077, "verdict": "FAIL"}, "A2": {"n": 52, "spearman": 0.14855288995133611, "verdict": "FAIL"}, "A3": {"n": 26, "median_q": 1.203901043643735, "verdict": "PASS"}, "A4": {"n_low_sig": 15, "n_high_sig": 11, "median_q_low_sig": 1.4374936331555115, "median_q_high_sig": 1.0101071945538809, "mann_whitney_p": 0.005493743165347766, "verdict": "PASS"}, "E_astro_spectro": {"n": 35, "n_ratio": 12, "median_q": 1.0922275677677311}, "E_q_above_1": {"n": 26, "above": 19}, "E_median_q_with_gaia_e": 1.301997296660435}

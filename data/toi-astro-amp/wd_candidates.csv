@@ -1,0 +1,7 @@
+toi,tic,tfop_disp,gaia_source_id,gaia_solution,period_d,dr4_eccentricity,m1_msun,m2_dark_msun,K_ast0_kms,K_rv_kms,K_rv_err_kms,K_sig,tess_depth_ppm,tess_duration_h,st_teff_k,st_rad_rsun,G_mag,galex_nuv_ab,galex_fuv_ab,predicted_half_phase_ppt,strength
+6936.01,63082902,FP,668547707285277440,Orbital,10.299233,0.0877,0.667,1.027,70.64,-72.91,1.60,-45.6,4219,2.022,4202,0.67,13.011,18.137 (0.036),20.442 (0.177; artifact flag 256),+0.85,strong
+5761.01,428703516,APC,548058859427458688,Orbital,19.544507,0.0382,0.902,0.576,35.07,-35.87,0.38,-93.7,4120,3.465,5221,0.77,12.250,no AIS source within 10 arcsec,,+0.31,strong
+6493.01,445522339,APC,5505926113861515392,OrbitalAlternative,3.066679,0.1395,0.567,0.548,74.66,-72.48,3.50,-20.7,3497,1.486,3808,0.57,13.454,no AIS source within 10 arcsec,,-0.26,strong
+7689.01,12999193,PC,6606473820890373248,OrbitalAlternative,1.482461,0.2791,0.222,0.604,127.77,-125.87,7.71,-16.3,26874,0.339,3478,0.251,14.518,no AIS source within 10 arcsec,,-1.65,strong
+7723.01,162093661,PC,5376542251294411136,OrbitalAlternative,6.334303,0.0897,0.559,0.603,62.79,-58.37,17.51,-3.3,10427,1.761,3800,0.565,14.469,20.004 (0.119),none,,weak velocity sign
+6225.01,352147273,APC,2877080501466010240,OrbitalAlternative,8.554855,0.1188,0.435,0.513,55.27,-43.66,10.67,-4.1,12373,1.865,3376,0.44,14.331,20.717 (0.136; NUV flag 1),none,,weak velocity sign
