@@ -1,0 +1,8 @@
+label,pulse_ppt,sigma_ppt,source
+measured: this work (toi-wd-conjunction-v1; TESS-QLP SAP; pre-registered),1.3111,0.2502,data/toi-wd-conjunction/wd_conjunction_summary.json
+measured: Belzedar94 v1.0.0 (TESSCut pixels; 19 Dec 2026),1.4387,0.1715,https://github.com/Belzedar94/tess-gaia-dr4-double-self-lensing-candidates
+predicted: lensing only (R_WD = 0; b = 0.4),1.1518,,data/toi-wd-conjunction/pulse_vs_wd_radius.csv
+predicted: R_WD = 0.7 Earth radii (expected for 1.08 Msun; b = 0.4),1.0441,,data/toi-wd-conjunction/pulse_vs_wd_radius.csv
+predicted: R_WD = 1.30 Earth radii (Motherway et al. PHOEBE; b = 0.4),0.7803,,data/toi-wd-conjunction/pulse_vs_wd_radius.csv
+predicted: R_WD = 1.54 Earth radii (Motherway et al. SED; b = 0.4),0.6304,,data/toi-wd-conjunction/pulse_vs_wd_radius.csv
+pre-registered prediction (16 Dec 2026; R_WD = 0.0075 Rsun; M = 1.03 Msun),0.85,,findings/2026-12-16-toi-wd-conjunction-prereg.md

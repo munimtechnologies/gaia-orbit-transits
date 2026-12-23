@@ -1,0 +1,12 @@
+===== run-01-python: python -m unittest -v test_wd_conjunction
+
+===== run-02-python: python -u wd_conjunction.py --out-dir /out --cache-dir /data/qlp
+TOI-6936.01 TIC 63082902 sectors [44, 45, 46, 71, 72]
+TOI-6936.01 {"control": "PASS", "L": "PASS", "amp_ppt": 1.3111311349046635, "sigma_ppt": 0.2501685173780491, "sigma_emp_ppt": 0.24574546873573974, "z": 5.240991746868416, "p_look": 0.024390243902439025, "phase": 0.4925, "n_events": 9, "n_null": 40}
+TOI-5761.01 TIC 428703516 sectors [19, 25, 26, 52, 59, 73, 79, 86]
+TOI-5761.01 {"control": "PASS", "L": "INCONCLUSIVE", "amp_ppt": 0.5103183816838261, "sigma_ppt": 0.2981595387479922, "sigma_emp_ppt": 0.2981595387479922, "z": 1.7115614808995026, "p_look": 0.3170731707317073, "phase": 0.49, "n_events": 9, "n_null": 40}
+TOI-6493.01 TIC 445522339 sectors [7, 8, 34, 35, 61, 62, 87, 88, 89]
+TOI-6493.01 {"control": "PASS", "L": "INCONCLUSIVE", "amp_ppt": -0.29859097426412223, "sigma_ppt": 0.2718735740709225, "sigma_emp_ppt": 0.2718735740709225, "z": 1.0982714126759157, "p_look": 0.04878048780487805, "phase": 0.4875, "n_events": 62, "n_null": 40}
+TOI-7689.01 TIC 12999193 sectors [2, 29, 69, 96]
+TOI-7689.01 {"control": "PASS", "L": "INCONCLUSIVE", "amp_ppt": -1.787074765190047, "sigma_ppt": 1.818530490895842, "sigma_emp_ppt": 1.818530490895842, "z": 0.9827026679710499, "p_look": 0.17073170731707318, "phase": 0.5125, "n_events": 34, "n_null": 40}
+{"6936.01": {"control": "PASS", "L": "PASS", "amp_ppt": 1.3111311349046635, "sigma_ppt": 0.2501685173780491, "sigma_emp_ppt": 0.24574546873573974, "z": 5.240991746868416, "p_look": 0.024390243902439025, "phase": 0.4925, "n_events": 9, "n_null": 40}, "5761.01": {"control": "PASS", "L": "INCONCLUSIVE", "amp_ppt": 0.5103183816838261, "sigma_ppt": 0.2981595387479922, "sigma_emp_ppt": 0.2981595387479922, "z": 1.7115614808995026, "p_look": 0.3170731707317073, "phase": 0.49, "n_events": 9, "n_null": 40}, "6493.01": {"control": "PASS", "L": "INCONCLUSIVE", "amp_ppt": -0.29859097426412223, "sigma_ppt": 0.2718735740709225, "sigma_emp_ppt": 0.2718735740709225, "z": 1.0982714126759157, "p_look": 0.04878048780487805, "phase": 0.4875, "n_events": 62, "n_null": 40}, "7689.01": {"control": "PASS", "L": "INCONCLUSIVE", "amp_ppt": -1.787074765190047, "sigma_ppt": 1.818530490895842, "sigma_emp_ppt": 1.818530490895842, "z": 0.9827026679710499, "p_look": 0.17073170731707318, "phase": 0.5125, "n_events": 34, "n_null": 40}}

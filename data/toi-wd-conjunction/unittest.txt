@@ -1,0 +1,21 @@
+test_header_string_values (test_wd_conjunction.TestFits.test_header_string_values) ... ok
+test_load_lc_filters_and_normalises (test_wd_conjunction.TestFits.test_load_lc_filters_and_normalises) ... ok
+test_qlp_dir (test_wd_conjunction.TestFits.test_qlp_dir) ... ok
+test_roundtrip (test_wd_conjunction.TestFits.test_roundtrip) ... ok
+test_control_fail_blocks (test_wd_conjunction.TestGrade.test_control_fail_blocks) ... ok
+test_fail_opposite_sign (test_wd_conjunction.TestGrade.test_fail_opposite_sign) ... ok
+test_fail_when_excluded (test_wd_conjunction.TestGrade.test_fail_when_excluded) ... ok
+test_inconclusive_when_noisy (test_wd_conjunction.TestGrade.test_inconclusive_when_noisy) ... ok
+test_no_data (test_wd_conjunction.TestGrade.test_no_data) ... ok
+test_pass (test_wd_conjunction.TestGrade.test_pass) ... ok
+test_targets_frozen (test_wd_conjunction.TestGrade.test_targets_frozen) ... ok
+test_combine (test_wd_conjunction.TestStats.test_combine) ... ok
+test_dip_mask_excludes_dip_points (test_wd_conjunction.TestStats.test_dip_mask_excludes_dip_points) ... ok
+test_event_amp_needs_both_sides (test_wd_conjunction.TestStats.test_event_amp_needs_both_sides) ... ok
+test_event_amp_recovers_box (test_wd_conjunction.TestStats.test_event_amp_recovers_box) ... ok
+test_stack_detects_injected_half_signal (test_wd_conjunction.TestStats.test_stack_detects_injected_half_signal) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.037s
+
+OK

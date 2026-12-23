@@ -1,0 +1,17 @@
+{
+ "name": "toi-wd-conjunction-v1",
+ "code": "runbook/toi-wd-conjunction-v1/wd_conjunction.py 0.1.0 (unchanged since the pre-registration commit 88e7ecb, 16 Dec 2026)",
+ "kind": "sealed CPU container, python:3.12, 1 CPU, 1 GB, network on",
+ "host": "blade",
+ "started_at": "2026-12-17T00:03:31Z",
+ "finished_at": "2026-12-17T00:11:32Z",
+ "steps": [
+  {"cmd": "python -m unittest -v test_wd_conjunction", "exit": 0, "result": "Ran 16 tests, OK"},
+  {"cmd": "python -u wd_conjunction.py --out-dir /out --cache-dir /data/qlp", "exit": 0, "seconds": 133}
+ ],
+ "gate": "the script waits until findings/2026-12-16-toi-wd-conjunction-prereg.md is public; it was",
+ "out_files": ["events_5761.01.csv", "events_6493.01.csv", "events_6936.01.csv", "events_7689.01.csv",
+               "folded_5761.01.csv", "folded_6493.01.csv", "folded_6936.01.csv", "folded_7689.01.csv",
+               "wd_conjunction_summary.json"],
+ "note": "Sanitised copy of the job runner's summary (local host paths removed). Results were first read on 23 Dec 2026."
+}
