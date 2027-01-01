@@ -1,0 +1,11 @@
+test_bigger_wd_smaller_pulse (test_diag_6936.TestPhysics.test_bigger_wd_smaller_pulse) ... ok
+test_conj_offset_circular (test_diag_6936.TestPhysics.test_conj_offset_circular) ... ok
+test_conj_offset_dr3 (test_diag_6936.TestPhysics.test_conj_offset_dr3) ... ok
+test_pulse_hand_values (test_diag_6936.TestPhysics.test_pulse_hand_values) ... ok
+test_upper_limit_monotonic (test_diag_6936.TestPhysics.test_upper_limit_monotonic) ... ok
+test_profile_recovers_box (test_diag_6936.TestProfile.test_profile_recovers_box) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.021s
+
+OK

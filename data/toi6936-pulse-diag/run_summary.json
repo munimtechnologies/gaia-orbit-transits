@@ -1,0 +1,19 @@
+{
+ "name": "toi6936-pulse-diag-v1",
+ "kind": "exploratory diagnostic (not pre-registered)",
+ "status": "ok",
+ "host": "MV2 Blade (sealed python:3.12 container)",
+ "started_at": "2026-12-23T19:54:11Z",
+ "finished_at": "2026-12-23T19:55:54Z",
+ "duration_seconds": 103,
+ "steps": [
+  {"step": "run-01", "cmd": "python fetch_frozen.py", "exit": 0,
+   "note": "wd_conjunction.py sha256 1dcfbe525acc4dd027553e6f5e82935e20f4d035e32f21a9b5aa4025469450a9, 18007 bytes"},
+  {"step": "run-02", "cmd": "python -m unittest -v test_diag_6936", "exit": 0, "note": "6 tests OK"},
+  {"step": "run-03", "cmd": "python -u diag_6936.py --out-dir /out --cache-dir /data/qlp", "exit": 0}
+ ],
+ "code": "runbook/toi6936-pulse-diag-v1/",
+ "out_files": ["diag_6936.json", "phase_scan_full_6936.csv", "profile_dip_6936.csv", "profile_pulse_6936.csv",
+               "pulse_vs_wd_radius.csv"],
+ "graded_in": "findings/2027-01-01-toi6936-pulse-diag-graded.md"
+}

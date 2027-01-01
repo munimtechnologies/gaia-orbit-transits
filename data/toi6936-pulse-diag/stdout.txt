@@ -1,0 +1,11 @@
+===== run-01-python: python fetch_frozen.py
+wd_conjunction.py sha256 1dcfbe525acc4dd027553e6f5e82935e20f4d035e32f21a9b5aa4025469450a9 18007 bytes
+
+===== run-02-python: python -m unittest -v test_diag_6936
+
+===== run-03-python: python -u diag_6936.py --out-dir /out --cache-dir /data/qlp
+TOI-6936.01 sectors [44, 45, 46, 71, 72]
+pulse {"amp_ppt": 1.3111311349046635, "sigma_ppt": 0.2501685173780491, "z": 5.240991746868416, "n_events": 9} positive events 9
+kspsap {"sectors": [44, 45, 46], "pulse_at_0.4925": {"amp_ppt": 1.291447585161612, "sigma_ppt": 0.3481095012038403, "z": 3.7098889306252727, "n_events": 5}, "dip": {"amp_ppt": -3.3842923653399706, "sigma_ppt": 0.2904560541131268, "z": -11.651650283804573, "n_events": 6}, "local_best_0.4825_0.5025": {"amp_ppt": 1.291447585161612, "sigma_ppt": 0.3481095012038403, "z": 3.7098889306252727, "n_events": 5, "phase": 0.4925}}
+full scan {"n_phases": 385, "z_at_pulse": 5.240991746868416, "rank_of_pulse": 1, "max_z_outside_0.47_0.53": 3.5855999682122213, "mad_sigma_ppt_outside": 0.27904147202027735}
+{"pulse_stack": {"amp_ppt": 1.3111311349046635, "sigma_ppt": 0.2501685173780491, "z": 5.240991746868416, "n_events": 9}, "pulse_loo_min_z": 4.467954237305448, "pulse_sectors_44_46": {"amp_ppt": 1.3362614330919167, "sigma_ppt": 0.3544228447878392, "z": 3.770246339204842, "n_events": 5}, "pulse_sectors_71_72": {"amp_ppt": 1.2861790452414428, "sigma_ppt": 0.3531639352165006, "z": 3.641875392664244, "n_events": 4}, "dr3_conjunction": {"offset_nominal": 0.49352338462984024, "offset_mc": {"p16": 0.48500326064033183, "p50": 0.4957074752376053, "p84": 0.5012054968716166, "p2.5": 0.4727457774448537, "p97.5": 0.5119920012432129, "n": 20000}, "stack_at_nominal": {"amp_ppt": 1.1851691788471908, "sigma_ppt": 0.2517378565938247, "z": 4.707949749327705, "n_events": 9}}, "r_wd_upper_2sigma_earth": {"this work (toi-wd-conjunction-v1, QLP SAP)": 1.2454868979980485, "Belzedar94 v1.0.0 (TESSCut pixels, 19 Dec 2026)": 0.5052719714376945}, "toi5761": {"dr3_offset": 0.5111664276751788, "stack_at_dr3_phase": {"amp_ppt": -0.18413856416891275, "sigma_ppt": 0.19701396202519408, "z": -0.9346472822335565, "n_events": 7}}}
